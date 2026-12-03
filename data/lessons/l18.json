@@ -1,0 +1,2853 @@
+{
+ "n": 18,
+ "title": "Participles",
+ "words": [
+  {
+   "c": "",
+   "e": "I sin (→ hamartiology)",
+   "g": "ἁμαρτάνω",
+   "gen": "",
+   "id": "18:ἁμαρτάνω",
+   "m": "ἁμαρτία (L7, sin) and ἁμαρτωλός (L9, sinner) share the root; \"hamartiology\" is the doctrine of *sin*; ἁμαρτάνω = to miss the mark, to *sin*",
+   "p": "verb",
+   "ph": "hah-mahr-TAH-noh",
+   "vf": [
+    {
+     "a": [
+      "I sin"
+     ],
+     "e": "I sin",
+     "g": "ἁμαρτάνω",
+     "l": 2,
+     "ph": "hah-mahr-TAH-noh",
+     "pn": "1s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "you sin"
+     ],
+     "e": "you sin",
+     "g": "ἁμαρτάνεις",
+     "l": 2,
+     "ph": "hah-mahr-TAH-nays",
+     "pn": "2s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "he sins",
+      "she sins",
+      "it sins"
+     ],
+     "e": "he/she/it sins",
+     "g": "ἁμαρτάνει",
+     "l": 2,
+     "ph": "hah-mahr-TAH-nay",
+     "pn": "3s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "we sin"
+     ],
+     "e": "we sin",
+     "g": "ἁμαρτάνομεν",
+     "l": 2,
+     "ph": "hah-mahr-TAH-no-mehn",
+     "pn": "1p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "y'all sin",
+      "you all sin"
+     ],
+     "e": "y'all sin",
+     "g": "ἁμαρτάνετε",
+     "l": 2,
+     "ph": "hah-mahr-TAH-neh-teh",
+     "pn": "2p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "they sin"
+     ],
+     "e": "they sin",
+     "g": "ἁμαρτάνουσιν",
+     "l": 2,
+     "ph": "hah-mahr-TAH-noo-seen",
+     "pn": "3p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "I was sinning",
+      "I sinned",
+      "I used to sin",
+      "they were sinning",
+      "they sinned",
+      "they used to sin"
+     ],
+     "e": "I was sinning / they were sinning",
+     "g": "ἡμάρτανον",
+     "l": 10,
+     "ph": "hay-MAHR-tah-non",
+     "pn": "1s/3p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "you were sinning",
+      "you sinned",
+      "you used to sin"
+     ],
+     "e": "you were sinning",
+     "g": "ἡμάρτανες",
+     "l": 10,
+     "ph": "hay-MAHR-tah-nehs",
+     "pn": "2s",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "he was sinning",
+      "she was sinning",
+      "it was sinning",
+      "he sinned",
+      "she sinned",
+      "it sinned",
+      "he used to sin",
+      "she used to sin",
+      "it used to sin"
+     ],
+     "e": "he/she/it was sinning",
+     "g": "ἡμάρτανεν",
+     "l": 10,
+     "ph": "hay-MAHR-tah-nehn",
+     "pn": "3s",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "we were sinning",
+      "we sinned",
+      "we used to sin"
+     ],
+     "e": "we were sinning",
+     "g": "ἡμαρτάνομεν",
+     "l": 10,
+     "ph": "hay-mahr-TAH-no-mehn",
+     "pn": "1p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "y'all were sinning",
+      "you all were sinning",
+      "y'all sinned",
+      "you all sinned",
+      "y'all used to sin",
+      "you all used to sin"
+     ],
+     "e": "y'all were sinning",
+     "g": "ἡμαρτάνετε",
+     "l": 10,
+     "ph": "hay-mahr-TAH-neh-teh",
+     "pn": "2p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "I will sin"
+     ],
+     "e": "I will sin",
+     "g": "ἁμαρτήσω",
+     "l": 12,
+     "ph": "hah-mahr-TAY-soh",
+     "pn": "1s",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "you will sin"
+     ],
+     "e": "you will sin",
+     "g": "ἁμαρτήσεις",
+     "l": 12,
+     "ph": "hah-mahr-TAY-says",
+     "pn": "2s",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "he will sin",
+      "she will sin",
+      "it will sin"
+     ],
+     "e": "he/she/it will sin",
+     "g": "ἁμαρτήσει",
+     "l": 12,
+     "ph": "hah-mahr-TAY-say",
+     "pn": "3s",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "we will sin"
+     ],
+     "e": "we will sin",
+     "g": "ἁμαρτήσομεν",
+     "l": 12,
+     "ph": "hah-mahr-TAY-so-mehn",
+     "pn": "1p",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "y'all will sin",
+      "you all will sin"
+     ],
+     "e": "y'all will sin",
+     "g": "ἁμαρτήσετε",
+     "l": 12,
+     "ph": "hah-mahr-TAY-seh-teh",
+     "pn": "2p",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "they will sin"
+     ],
+     "e": "they will sin",
+     "g": "ἁμαρτήσουσιν",
+     "l": 12,
+     "ph": "hah-mahr-TAY-soo-seen",
+     "pn": "3p",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "I sinned",
+      "they sinned"
+     ],
+     "e": "I sinned / they sinned",
+     "g": "ἥμαρτον",
+     "l": 14,
+     "ph": "HAY-mahr-ton",
+     "pn": "1s/3p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "you sinned"
+     ],
+     "e": "you sinned",
+     "g": "ἥμαρτες",
+     "l": 14,
+     "ph": "HAY-mahr-tehs",
+     "pn": "2s",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "he sinned",
+      "she sinned",
+      "it sinned"
+     ],
+     "e": "he/she/it sinned",
+     "g": "ἥμαρτεν",
+     "l": 14,
+     "ph": "HAY-mahr-tehn",
+     "pn": "3s",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "we sinned"
+     ],
+     "e": "we sinned",
+     "g": "ἡμάρτομεν",
+     "l": 14,
+     "ph": "hay-MAHR-to-mehn",
+     "pn": "1p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "y'all sinned",
+      "you all sinned"
+     ],
+     "e": "y'all sinned",
+     "g": "ἡμάρτετε",
+     "l": 14,
+     "ph": "hay-MAHR-teh-teh",
+     "pn": "2p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "I have sinned"
+     ],
+     "e": "I have sinned",
+     "g": "ἡμάρτηκα",
+     "l": 15,
+     "ph": "hay-MAHR-tay-kah",
+     "pn": "1s",
+     "t": "xa",
+     "tl": "perfect active"
+    },
+    {
+     "a": [
+      "you have sinned"
+     ],
+     "e": "you have sinned",
+     "g": "ἡμάρτηκας",
+     "l": 15,
+     "ph": "hay-MAHR-tay-kahs",
+     "pn": "2s",
+     "t": "xa",
+     "tl": "perfect active"
+    },
+    {
+     "a": [
+      "he has sinned",
+      "she has sinned",
+      "it has sinned"
+     ],
+     "e": "he/she/it has sinned",
+     "g": "ἡμάρτηκεν",
+     "l": 15,
+     "ph": "hay-MAHR-tay-kehn",
+     "pn": "3s",
+     "t": "xa",
+     "tl": "perfect active"
+    },
+    {
+     "a": [
+      "we have sinned"
+     ],
+     "e": "we have sinned",
+     "g": "ἡμαρτήκαμεν",
+     "l": 15,
+     "ph": "hay-mahr-TAY-kah-mehn",
+     "pn": "1p",
+     "t": "xa",
+     "tl": "perfect active"
+    },
+    {
+     "a": [
+      "y'all have sinned",
+      "you all have sinned"
+     ],
+     "e": "y'all have sinned",
+     "g": "ἡμαρτήκατε",
+     "l": 15,
+     "ph": "hay-mahr-TAY-kah-teh",
+     "pn": "2p",
+     "t": "xa",
+     "tl": "perfect active"
+    },
+    {
+     "a": [
+      "they have sinned"
+     ],
+     "e": "they have sinned",
+     "g": "ἡμαρτήκασιν",
+     "l": 15,
+     "ph": "hay-mahr-TAY-kah-seen",
+     "pn": "3p",
+     "t": "xa",
+     "tl": "perfect active"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "e": "(dep.) I wish, want",
+   "g": "βούλομαι",
+   "gen": "",
+   "id": "18:βούλομαι",
+   "m": "sounds like \"bull-oh-my\" — the *bull* *wants* the red cape; a deponent (L9): -ομαι ending, active meaning \"I *wish*\"",
+   "p": "verb",
+   "ph": "BOO-lo-mai",
+   "vf": [
+    {
+     "a": [
+      "I wish",
+      "I want"
+     ],
+     "e": "I wish",
+     "g": "βούλομαι",
+     "l": 9,
+     "ph": "BOO-lo-mai",
+     "pn": "1s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "you wish",
+      "you want"
+     ],
+     "e": "you wish",
+     "g": "βούλῃ",
+     "l": 9,
+     "ph": "BOO-lay",
+     "pn": "2s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "he wishes",
+      "she wishes",
+      "it wishes",
+      "he wants",
+      "she wants",
+      "it wants"
+     ],
+     "e": "he/she/it wishes",
+     "g": "βούλεται",
+     "l": 9,
+     "ph": "BOO-leh-tai",
+     "pn": "3s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "we wish",
+      "we want"
+     ],
+     "e": "we wish",
+     "g": "βουλόμεθα",
+     "l": 9,
+     "ph": "boo-LO-meh-thah",
+     "pn": "1p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "y'all wish",
+      "you all wish",
+      "y'all want",
+      "you all want"
+     ],
+     "e": "y'all wish",
+     "g": "βούλεσθε",
+     "l": 9,
+     "ph": "BOO-leh-stheh",
+     "pn": "2p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "they wish",
+      "they want"
+     ],
+     "e": "they wish",
+     "g": "βούλονται",
+     "l": 9,
+     "ph": "BOO-lon-tai",
+     "pn": "3p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "I was wishing",
+      "I wished",
+      "I used to wish",
+      "I was wanting",
+      "I wanted",
+      "I used to want"
+     ],
+     "e": "I was wishing",
+     "g": "ἐβουλόμην",
+     "l": 11,
+     "ph": "eh-boo-LO-mayn",
+     "pn": "1s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "you were wishing",
+      "you wished",
+      "you used to wish",
+      "you were wanting",
+      "you wanted",
+      "you used to want"
+     ],
+     "e": "you were wishing",
+     "g": "ἐβούλου",
+     "l": 11,
+     "ph": "eh-BOO-loo",
+     "pn": "2s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "he was wishing",
+      "she was wishing",
+      "it was wishing",
+      "he wished",
+      "she wished",
+      "it wished",
+      "he used to wish",
+      "she used to wish",
+      "it used to wish",
+      "he was wanting",
+      "she was wanting",
+      "it was wanting",
+      "he wanted",
+      "she wanted",
+      "it wanted",
+      "he used to want",
+      "she used to want",
+      "it used to want"
+     ],
+     "e": "he/she/it was wishing",
+     "g": "ἐβούλετο",
+     "l": 11,
+     "ph": "eh-BOO-leh-to",
+     "pn": "3s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "we were wishing",
+      "we wished",
+      "we used to wish",
+      "we were wanting",
+      "we wanted",
+      "we used to want"
+     ],
+     "e": "we were wishing",
+     "g": "ἐβουλόμεθα",
+     "l": 11,
+     "ph": "eh-boo-LO-meh-thah",
+     "pn": "1p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "y'all were wishing",
+      "you all were wishing",
+      "y'all wished",
+      "you all wished",
+      "y'all used to wish",
+      "you all used to wish",
+      "y'all were wanting",
+      "you all were wanting",
+      "y'all wanted",
+      "you all wanted",
+      "y'all used to want",
+      "you all used to want"
+     ],
+     "e": "y'all were wishing",
+     "g": "ἐβούλεσθε",
+     "l": 11,
+     "ph": "eh-BOO-leh-stheh",
+     "pn": "2p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "they were wishing",
+      "they wished",
+      "they used to wish",
+      "they were wanting",
+      "they wanted",
+      "they used to want"
+     ],
+     "e": "they were wishing",
+     "g": "ἐβούλοντο",
+     "l": 11,
+     "ph": "eh-BOO-lon-to",
+     "pn": "3p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "I wished",
+      "I wanted"
+     ],
+     "e": "I wished",
+     "g": "ἐβουλήθην",
+     "l": 16,
+     "ph": "eh-boo-LAY-thayn",
+     "pn": "1s",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "you wished",
+      "you wanted"
+     ],
+     "e": "you wished",
+     "g": "ἐβουλήθης",
+     "l": 16,
+     "ph": "eh-boo-LAY-thays",
+     "pn": "2s",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "he wished",
+      "she wished",
+      "it wished",
+      "he wanted",
+      "she wanted",
+      "it wanted"
+     ],
+     "e": "he/she/it wished",
+     "g": "ἐβουλήθη",
+     "l": 16,
+     "ph": "eh-boo-LAY-thay",
+     "pn": "3s",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "we wished",
+      "we wanted"
+     ],
+     "e": "we wished",
+     "g": "ἐβουλήθημεν",
+     "l": 16,
+     "ph": "eh-boo-LAY-thay-mehn",
+     "pn": "1p",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "y'all wished",
+      "you all wished",
+      "y'all wanted",
+      "you all wanted"
+     ],
+     "e": "y'all wished",
+     "g": "ἐβουλήθητε",
+     "l": 16,
+     "ph": "eh-boo-LAY-thay-teh",
+     "pn": "2p",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "they wished",
+      "they wanted"
+     ],
+     "e": "they wished",
+     "g": "ἐβουλήθησαν",
+     "l": 16,
+     "ph": "eh-boo-LAY-thay-sahn",
+     "pn": "3p",
+     "t": "ap",
+     "tl": "aorist passive"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "e": "I persecute, pursue",
+   "g": "διώκω",
+   "gen": "",
+   "id": "18:διώκω",
+   "m": "sounds like \"dee-OH-ko\" — \"*D, oh,* the cops *pursue* me!\"; Saul *persecuted* the church (Acts 9:4, τί με διώκεις;)",
+   "p": "verb",
+   "ph": "dee-OH-koh",
+   "vf": [
+    {
+     "a": [
+      "I persecute",
+      "I pursue"
+     ],
+     "e": "I persecute",
+     "g": "διώκω",
+     "l": 2,
+     "ph": "dee-OH-koh",
+     "pn": "1s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "you persecute",
+      "you pursue"
+     ],
+     "e": "you persecute",
+     "g": "διώκεις",
+     "l": 2,
+     "ph": "dee-OH-kays",
+     "pn": "2s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "he persecutes",
+      "she persecutes",
+      "it persecutes",
+      "he pursues",
+      "she pursues",
+      "it pursues"
+     ],
+     "e": "he/she/it persecutes",
+     "g": "διώκει",
+     "l": 2,
+     "ph": "dee-OH-kay",
+     "pn": "3s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "we persecute",
+      "we pursue"
+     ],
+     "e": "we persecute",
+     "g": "διώκομεν",
+     "l": 2,
+     "ph": "dee-OH-ko-mehn",
+     "pn": "1p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "y'all persecute",
+      "you all persecute",
+      "y'all pursue",
+      "you all pursue"
+     ],
+     "e": "y'all persecute",
+     "g": "διώκετε",
+     "l": 2,
+     "ph": "dee-OH-keh-teh",
+     "pn": "2p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "they persecute",
+      "they pursue"
+     ],
+     "e": "they persecute",
+     "g": "διώκουσιν",
+     "l": 2,
+     "ph": "dee-OH-koo-seen",
+     "pn": "3p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "I am being persecuted",
+      "I am persecuted",
+      "I persecute for myself",
+      "I persecute myself",
+      "I am being pursued",
+      "I am pursued",
+      "I pursue for myself",
+      "I pursue myself"
+     ],
+     "e": "I am being persecuted / I persecute for myself",
+     "g": "διώκομαι",
+     "l": 9,
+     "ph": "dee-OH-ko-mai",
+     "pn": "1s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "you are being persecuted",
+      "you are persecuted",
+      "you persecute for yourself",
+      "you persecute yourself",
+      "you are being pursued",
+      "you are pursued",
+      "you pursue for yourself",
+      "you pursue yourself"
+     ],
+     "e": "you are being persecuted / you persecute for yourself",
+     "g": "διώκῃ",
+     "l": 9,
+     "ph": "dee-OH-kay",
+     "pn": "2s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "he is being persecuted",
+      "she is being persecuted",
+      "it is being persecuted",
+      "he is persecuted",
+      "she is persecuted",
+      "it is persecuted",
+      "he persecutes for himself",
+      "she persecutes for herself",
+      "it persecutes for itself",
+      "he persecutes himself",
+      "she persecutes herself",
+      "it persecutes itself",
+      "he is being pursued",
+      "she is being pursued",
+      "it is being pursued",
+      "he is pursued",
+      "she is pursued",
+      "it is pursued",
+      "he pursues for himself",
+      "she pursues for herself",
+      "it pursues for itself",
+      "he pursues himself",
+      "she pursues herself",
+      "it pursues itself"
+     ],
+     "e": "he/she/it is being persecuted / he/she/it persecutes for himself/herself/itself",
+     "g": "διώκεται",
+     "l": 9,
+     "ph": "dee-OH-keh-tai",
+     "pn": "3s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "we are being persecuted",
+      "we are persecuted",
+      "we persecute for ourselves",
+      "we persecute ourselves",
+      "we are being pursued",
+      "we are pursued",
+      "we pursue for ourselves",
+      "we pursue ourselves"
+     ],
+     "e": "we are being persecuted / we persecute for ourselves",
+     "g": "διωκόμεθα",
+     "l": 9,
+     "ph": "dee-oh-KO-meh-thah",
+     "pn": "1p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "y'all are being persecuted",
+      "you all are being persecuted",
+      "y'all are persecuted",
+      "you all are persecuted",
+      "y'all persecute for yourselves",
+      "you all persecute for yourselves",
+      "y'all persecute yourselves",
+      "you all persecute yourselves",
+      "y'all are being pursued",
+      "you all are being pursued",
+      "y'all are pursued",
+      "you all are pursued",
+      "y'all pursue for yourselves",
+      "you all pursue for yourselves",
+      "y'all pursue yourselves",
+      "you all pursue yourselves"
+     ],
+     "e": "y'all are being persecuted / y'all persecute for yourselves",
+     "g": "διώκεσθε",
+     "l": 9,
+     "ph": "dee-OH-keh-stheh",
+     "pn": "2p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "they are being persecuted",
+      "they are persecuted",
+      "they persecute for themselves",
+      "they persecute themselves",
+      "they are being pursued",
+      "they are pursued",
+      "they pursue for themselves",
+      "they pursue themselves"
+     ],
+     "e": "they are being persecuted / they persecute for themselves",
+     "g": "διώκονται",
+     "l": 9,
+     "ph": "dee-OH-kon-tai",
+     "pn": "3p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "I was persecuting",
+      "I persecuted",
+      "I used to persecute",
+      "I was pursuing",
+      "I pursued",
+      "I used to pursue",
+      "they were persecuting",
+      "they persecuted",
+      "they used to persecute",
+      "they were pursuing",
+      "they pursued",
+      "they used to pursue"
+     ],
+     "e": "I was persecuting / they were persecuting",
+     "g": "ἐδίωκον",
+     "l": 10,
+     "ph": "eh-DEE-oh-kon",
+     "pn": "1s/3p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "you were persecuting",
+      "you persecuted",
+      "you used to persecute",
+      "you were pursuing",
+      "you pursued",
+      "you used to pursue"
+     ],
+     "e": "you were persecuting",
+     "g": "ἐδίωκες",
+     "l": 10,
+     "ph": "eh-DEE-oh-kehs",
+     "pn": "2s",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "he was persecuting",
+      "she was persecuting",
+      "it was persecuting",
+      "he persecuted",
+      "she persecuted",
+      "it persecuted",
+      "he used to persecute",
+      "she used to persecute",
+      "it used to persecute",
+      "he was pursuing",
+      "she was pursuing",
+      "it was pursuing",
+      "he pursued",
+      "she pursued",
+      "it pursued",
+      "he used to pursue",
+      "she used to pursue",
+      "it used to pursue"
+     ],
+     "e": "he/she/it was persecuting",
+     "g": "ἐδίωκεν",
+     "l": 10,
+     "ph": "eh-DEE-oh-kehn",
+     "pn": "3s",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "we were persecuting",
+      "we persecuted",
+      "we used to persecute",
+      "we were pursuing",
+      "we pursued",
+      "we used to pursue"
+     ],
+     "e": "we were persecuting",
+     "g": "ἐδιώκομεν",
+     "l": 10,
+     "ph": "eh-dee-OH-ko-mehn",
+     "pn": "1p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "y'all were persecuting",
+      "you all were persecuting",
+      "y'all persecuted",
+      "you all persecuted",
+      "y'all used to persecute",
+      "you all used to persecute",
+      "y'all were pursuing",
+      "you all were pursuing",
+      "y'all pursued",
+      "you all pursued",
+      "y'all used to pursue",
+      "you all used to pursue"
+     ],
+     "e": "y'all were persecuting",
+     "g": "ἐδιώκετε",
+     "l": 10,
+     "ph": "eh-dee-OH-keh-teh",
+     "pn": "2p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "I was being persecuted",
+      "I was persecuted",
+      "I was persecuting for myself",
+      "I persecuted for myself",
+      "I was being pursued",
+      "I was pursued",
+      "I was pursuing for myself",
+      "I pursued for myself"
+     ],
+     "e": "I was being persecuted / I persecuted for myself",
+     "g": "ἐδιωκόμην",
+     "l": 11,
+     "ph": "eh-dee-oh-KO-mayn",
+     "pn": "1s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "you were being persecuted",
+      "you were persecuted",
+      "you were persecuting for yourself",
+      "you persecuted for yourself",
+      "you were being pursued",
+      "you were pursued",
+      "you were pursuing for yourself",
+      "you pursued for yourself"
+     ],
+     "e": "you were being persecuted / you persecuted for yourself",
+     "g": "ἐδιώκου",
+     "l": 11,
+     "ph": "eh-dee-OH-koo",
+     "pn": "2s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "he was being persecuted",
+      "she was being persecuted",
+      "it was being persecuted",
+      "he was persecuted",
+      "she was persecuted",
+      "it was persecuted",
+      "he was persecuting for himself",
+      "she was persecuting for herself",
+      "it was persecuting for itself",
+      "he persecuted for himself",
+      "she persecuted for herself",
+      "it persecuted for itself",
+      "he was being pursued",
+      "she was being pursued",
+      "it was being pursued",
+      "he was pursued",
+      "she was pursued",
+      "it was pursued",
+      "he was pursuing for himself",
+      "she was pursuing for herself",
+      "it was pursuing for itself",
+      "he pursued for himself",
+      "she pursued for herself",
+      "it pursued for itself"
+     ],
+     "e": "he/she/it was being persecuted / he/she/it persecuted for himself/herself/itself",
+     "g": "ἐδιώκετο",
+     "l": 11,
+     "ph": "eh-dee-OH-keh-to",
+     "pn": "3s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "we were being persecuted",
+      "we were persecuted",
+      "we were persecuting for ourselves",
+      "we persecuted for ourselves",
+      "we were being pursued",
+      "we were pursued",
+      "we were pursuing for ourselves",
+      "we pursued for ourselves"
+     ],
+     "e": "we were being persecuted / we persecuted for ourselves",
+     "g": "ἐδιωκόμεθα",
+     "l": 11,
+     "ph": "eh-dee-oh-KO-meh-thah",
+     "pn": "1p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "y'all were being persecuted",
+      "you all were being persecuted",
+      "y'all were persecuted",
+      "you all were persecuted",
+      "y'all were persecuting for yourselves",
+      "you all were persecuting for yourselves",
+      "y'all persecuted for yourselves",
+      "you all persecuted for yourselves",
+      "y'all were being pursued",
+      "you all were being pursued",
+      "y'all were pursued",
+      "you all were pursued",
+      "y'all were pursuing for yourselves",
+      "you all were pursuing for yourselves",
+      "y'all pursued for yourselves",
+      "you all pursued for yourselves"
+     ],
+     "e": "y'all were being persecuted / y'all persecuted for yourselves",
+     "g": "ἐδιώκεσθε",
+     "l": 11,
+     "ph": "eh-dee-OH-keh-stheh",
+     "pn": "2p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "they were being persecuted",
+      "they were persecuted",
+      "they were persecuting for themselves",
+      "they persecuted for themselves",
+      "they were being pursued",
+      "they were pursued",
+      "they were pursuing for themselves",
+      "they pursued for themselves"
+     ],
+     "e": "they were being persecuted / they persecuted for themselves",
+     "g": "ἐδιώκοντο",
+     "l": 11,
+     "ph": "eh-dee-OH-kon-to",
+     "pn": "3p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "I will persecute",
+      "I will pursue"
+     ],
+     "e": "I will persecute",
+     "g": "διώξω",
+     "l": 12,
+     "ph": "dee-OH-ksoh",
+     "pn": "1s",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "you will persecute",
+      "you will pursue"
+     ],
+     "e": "you will persecute",
+     "g": "διώξεις",
+     "l": 12,
+     "ph": "dee-OH-ksays",
+     "pn": "2s",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "he will persecute",
+      "she will persecute",
+      "it will persecute",
+      "he will pursue",
+      "she will pursue",
+      "it will pursue"
+     ],
+     "e": "he/she/it will persecute",
+     "g": "διώξει",
+     "l": 12,
+     "ph": "dee-OH-ksay",
+     "pn": "3s",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "we will persecute",
+      "we will pursue"
+     ],
+     "e": "we will persecute",
+     "g": "διώξομεν",
+     "l": 12,
+     "ph": "dee-OH-kso-mehn",
+     "pn": "1p",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "y'all will persecute",
+      "you all will persecute",
+      "y'all will pursue",
+      "you all will pursue"
+     ],
+     "e": "y'all will persecute",
+     "g": "διώξετε",
+     "l": 12,
+     "ph": "dee-OH-kseh-teh",
+     "pn": "2p",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "they will persecute",
+      "they will pursue"
+     ],
+     "e": "they will persecute",
+     "g": "διώξουσιν",
+     "l": 12,
+     "ph": "dee-OH-ksoo-seen",
+     "pn": "3p",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "I persecuted",
+      "I pursued"
+     ],
+     "e": "I persecuted",
+     "g": "ἐδίωξα",
+     "l": 13,
+     "ph": "eh-DEE-oh-ksah",
+     "pn": "1s",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "you persecuted",
+      "you pursued"
+     ],
+     "e": "you persecuted",
+     "g": "ἐδίωξας",
+     "l": 13,
+     "ph": "eh-DEE-oh-ksahs",
+     "pn": "2s",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "he persecuted",
+      "she persecuted",
+      "it persecuted",
+      "he pursued",
+      "she pursued",
+      "it pursued"
+     ],
+     "e": "he/she/it persecuted",
+     "g": "ἐδίωξεν",
+     "l": 13,
+     "ph": "eh-DEE-oh-ksehn",
+     "pn": "3s",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "we persecuted",
+      "we pursued"
+     ],
+     "e": "we persecuted",
+     "g": "ἐδιώξαμεν",
+     "l": 13,
+     "ph": "eh-dee-OH-ksah-mehn",
+     "pn": "1p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "y'all persecuted",
+      "you all persecuted",
+      "y'all pursued",
+      "you all pursued"
+     ],
+     "e": "y'all persecuted",
+     "g": "ἐδιώξατε",
+     "l": 13,
+     "ph": "eh-dee-OH-ksah-teh",
+     "pn": "2p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "they persecuted",
+      "they pursued"
+     ],
+     "e": "they persecuted",
+     "g": "ἐδίωξαν",
+     "l": 13,
+     "ph": "eh-DEE-oh-ksahn",
+     "pn": "3p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "I will be persecuted",
+      "I will be pursued"
+     ],
+     "e": "I will be persecuted",
+     "g": "διωχθήσομαι",
+     "l": 16,
+     "ph": "dee-oh-KHTHAY-so-mai",
+     "pn": "1s",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "you will be persecuted",
+      "you will be pursued"
+     ],
+     "e": "you will be persecuted",
+     "g": "διωχθήσῃ",
+     "l": 16,
+     "ph": "dee-oh-KHTHAY-say",
+     "pn": "2s",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "he will be persecuted",
+      "she will be persecuted",
+      "it will be persecuted",
+      "he will be pursued",
+      "she will be pursued",
+      "it will be pursued"
+     ],
+     "e": "he/she/it will be persecuted",
+     "g": "διωχθήσεται",
+     "l": 16,
+     "ph": "dee-oh-KHTHAY-seh-tai",
+     "pn": "3s",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "we will be persecuted",
+      "we will be pursued"
+     ],
+     "e": "we will be persecuted",
+     "g": "διωχθησόμεθα",
+     "l": 16,
+     "ph": "dee-oh-khthay-SO-meh-thah",
+     "pn": "1p",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "y'all will be persecuted",
+      "you all will be persecuted",
+      "y'all will be pursued",
+      "you all will be pursued"
+     ],
+     "e": "y'all will be persecuted",
+     "g": "διωχθήσεσθε",
+     "l": 16,
+     "ph": "dee-oh-KHTHAY-seh-stheh",
+     "pn": "2p",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "they will be persecuted",
+      "they will be pursued"
+     ],
+     "e": "they will be persecuted",
+     "g": "διωχθήσονται",
+     "l": 16,
+     "ph": "dee-oh-KHTHAY-son-tai",
+     "pn": "3p",
+     "t": "fp",
+     "tl": "future passive"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "e": "(dep.) I work, do (→ energy)",
+   "g": "ἐργάζομαι",
+   "gen": "",
+   "id": "18:ἐργάζομαι",
+   "m": "ἔργον (L4, work, \"ergonomic,\" \"energy\") made into a verb: \"I *work*\"; a deponent (L9)",
+   "p": "verb",
+   "ph": "ehr-GAH-zo-mai",
+   "vf": [
+    {
+     "a": [
+      "I work",
+      "I do"
+     ],
+     "e": "I work",
+     "g": "ἐργάζομαι",
+     "l": 9,
+     "ph": "ehr-GAH-zo-mai",
+     "pn": "1s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "you work",
+      "you do"
+     ],
+     "e": "you work",
+     "g": "ἐργάζῃ",
+     "l": 9,
+     "ph": "ehr-GAH-zay",
+     "pn": "2s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "he works",
+      "she works",
+      "it works",
+      "he does",
+      "she does",
+      "it does"
+     ],
+     "e": "he/she/it works",
+     "g": "ἐργάζεται",
+     "l": 9,
+     "ph": "ehr-GAH-zeh-tai",
+     "pn": "3s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "we work",
+      "we do"
+     ],
+     "e": "we work",
+     "g": "ἐργαζόμεθα",
+     "l": 9,
+     "ph": "ehr-gah-ZO-meh-thah",
+     "pn": "1p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "y'all work",
+      "you all work",
+      "y'all do",
+      "you all do"
+     ],
+     "e": "y'all work",
+     "g": "ἐργάζεσθε",
+     "l": 9,
+     "ph": "ehr-GAH-zeh-stheh",
+     "pn": "2p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "they work",
+      "they do"
+     ],
+     "e": "they work",
+     "g": "ἐργάζονται",
+     "l": 9,
+     "ph": "ehr-GAH-zon-tai",
+     "pn": "3p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "I was working",
+      "I worked",
+      "I used to work",
+      "I was doing",
+      "I did",
+      "I used to do"
+     ],
+     "e": "I was working",
+     "g": "ἠργαζόμην",
+     "l": 11,
+     "ph": "ayr-gah-ZO-mayn",
+     "pn": "1s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "you were working",
+      "you worked",
+      "you used to work",
+      "you were doing",
+      "you did",
+      "you used to do"
+     ],
+     "e": "you were working",
+     "g": "ἠργάζου",
+     "l": 11,
+     "ph": "ayr-GAH-zoo",
+     "pn": "2s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "he was working",
+      "she was working",
+      "it was working",
+      "he worked",
+      "she worked",
+      "it worked",
+      "he used to work",
+      "she used to work",
+      "it used to work",
+      "he was doing",
+      "she was doing",
+      "it was doing",
+      "he did",
+      "she did",
+      "it did",
+      "he used to do",
+      "she used to do",
+      "it used to do"
+     ],
+     "e": "he/she/it was working",
+     "g": "ἠργάζετο",
+     "l": 11,
+     "ph": "ayr-GAH-zeh-to",
+     "pn": "3s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "we were working",
+      "we worked",
+      "we used to work",
+      "we were doing",
+      "we did",
+      "we used to do"
+     ],
+     "e": "we were working",
+     "g": "ἠργαζόμεθα",
+     "l": 11,
+     "ph": "ayr-gah-ZO-meh-thah",
+     "pn": "1p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "y'all were working",
+      "you all were working",
+      "y'all worked",
+      "you all worked",
+      "y'all used to work",
+      "you all used to work",
+      "y'all were doing",
+      "you all were doing",
+      "y'all did",
+      "you all did",
+      "y'all used to do",
+      "you all used to do"
+     ],
+     "e": "y'all were working",
+     "g": "ἠργάζεσθε",
+     "l": 11,
+     "ph": "ayr-GAH-zeh-stheh",
+     "pn": "2p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "they were working",
+      "they worked",
+      "they used to work",
+      "they were doing",
+      "they did",
+      "they used to do"
+     ],
+     "e": "they were working",
+     "g": "ἠργάζοντο",
+     "l": 11,
+     "ph": "ayr-GAH-zon-to",
+     "pn": "3p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "I worked",
+      "I did"
+     ],
+     "e": "I worked",
+     "g": "ἠργασάμην",
+     "l": 13,
+     "ph": "ayr-gah-SAH-mayn",
+     "pn": "1s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "you worked",
+      "you did"
+     ],
+     "e": "you worked",
+     "g": "ἠργάσω",
+     "l": 13,
+     "ph": "ayr-GAH-soh",
+     "pn": "2s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "he worked",
+      "she worked",
+      "it worked",
+      "he did",
+      "she did",
+      "it did"
+     ],
+     "e": "he/she/it worked",
+     "g": "ἠργάσατο",
+     "l": 13,
+     "ph": "ayr-GAH-sah-to",
+     "pn": "3s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "we worked",
+      "we did"
+     ],
+     "e": "we worked",
+     "g": "ἠργασάμεθα",
+     "l": 13,
+     "ph": "ayr-gah-SAH-meh-thah",
+     "pn": "1p",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "y'all worked",
+      "you all worked",
+      "y'all did",
+      "you all did"
+     ],
+     "e": "y'all worked",
+     "g": "ἠργάσασθε",
+     "l": 13,
+     "ph": "ayr-GAH-sah-stheh",
+     "pn": "2p",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "they worked",
+      "they did"
+     ],
+     "e": "they worked",
+     "g": "ἠργάσαντο",
+     "l": 13,
+     "ph": "ayr-GAH-sahn-to",
+     "pn": "3p",
+     "t": "am",
+     "tl": "aorist middle"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "e": "(usu. dep.) I bring good news, preach (→ evangelize)",
+   "g": "εὐαγγελίζομαι",
+   "gen": "",
+   "id": "18:εὐαγγελίζομαι",
+   "m": "εὐ (\"good,\" as in \"eulogy\") + ἄγγελος (L4, messenger, \"angel\") = a good-news messenger: \"I *evangelize*, *preach* the good news\"; compare εὐαγγέλιον (good news)",
+   "p": "verb",
+   "ph": "yoo-ahn-geh-LEE-zo-mai",
+   "vf": [
+    {
+     "a": [
+      "I bring good news",
+      "I preach"
+     ],
+     "e": "I bring good news",
+     "g": "εὐαγγελίζομαι",
+     "l": 9,
+     "ph": "yoo-ahn-geh-LEE-zo-mai",
+     "pn": "1s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "you bring good news",
+      "you preach"
+     ],
+     "e": "you bring good news",
+     "g": "εὐαγγελίζῃ",
+     "l": 9,
+     "ph": "yoo-ahn-geh-LEE-zay",
+     "pn": "2s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "he brings good news",
+      "she brings good news",
+      "it brings good news",
+      "he preaches",
+      "she preaches",
+      "it preaches"
+     ],
+     "e": "he/she/it brings good news",
+     "g": "εὐαγγελίζεται",
+     "l": 9,
+     "ph": "yoo-ahn-geh-LEE-zeh-tai",
+     "pn": "3s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "we bring good news",
+      "we preach"
+     ],
+     "e": "we bring good news",
+     "g": "εὐαγγελιζόμεθα",
+     "l": 9,
+     "ph": "yoo-ahn-geh-lee-ZO-meh-thah",
+     "pn": "1p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "y'all bring good news",
+      "you all bring good news",
+      "y'all preach",
+      "you all preach"
+     ],
+     "e": "y'all bring good news",
+     "g": "εὐαγγελίζεσθε",
+     "l": 9,
+     "ph": "yoo-ahn-geh-LEE-zeh-stheh",
+     "pn": "2p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "they bring good news",
+      "they preach"
+     ],
+     "e": "they bring good news",
+     "g": "εὐαγγελίζονται",
+     "l": 9,
+     "ph": "yoo-ahn-geh-LEE-zon-tai",
+     "pn": "3p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "I was bringing good news",
+      "I brought good news",
+      "I used to bring good news",
+      "I was preaching",
+      "I preached",
+      "I used to preach"
+     ],
+     "e": "I was bringing good news",
+     "g": "εὐηγγελιζόμην",
+     "l": 11,
+     "ph": "yoo-ayn-geh-lee-ZO-mayn",
+     "pn": "1s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "you were bringing good news",
+      "you brought good news",
+      "you used to bring good news",
+      "you were preaching",
+      "you preached",
+      "you used to preach"
+     ],
+     "e": "you were bringing good news",
+     "g": "εὐηγγελίζου",
+     "l": 11,
+     "ph": "yoo-ayn-geh-LEE-zoo",
+     "pn": "2s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "he was bringing good news",
+      "she was bringing good news",
+      "it was bringing good news",
+      "he brought good news",
+      "she brought good news",
+      "it brought good news",
+      "he used to bring good news",
+      "she used to bring good news",
+      "it used to bring good news",
+      "he was preaching",
+      "she was preaching",
+      "it was preaching",
+      "he preached",
+      "she preached",
+      "it preached",
+      "he used to preach",
+      "she used to preach",
+      "it used to preach"
+     ],
+     "e": "he/she/it was bringing good news",
+     "g": "εὐηγγελίζετο",
+     "l": 11,
+     "ph": "yoo-ayn-geh-LEE-zeh-to",
+     "pn": "3s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "we were bringing good news",
+      "we brought good news",
+      "we used to bring good news",
+      "we were preaching",
+      "we preached",
+      "we used to preach"
+     ],
+     "e": "we were bringing good news",
+     "g": "εὐηγγελιζόμεθα",
+     "l": 11,
+     "ph": "yoo-ayn-geh-lee-ZO-meh-thah",
+     "pn": "1p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "y'all were bringing good news",
+      "you all were bringing good news",
+      "y'all brought good news",
+      "you all brought good news",
+      "y'all used to bring good news",
+      "you all used to bring good news",
+      "y'all were preaching",
+      "you all were preaching",
+      "y'all preached",
+      "you all preached",
+      "y'all used to preach",
+      "you all used to preach"
+     ],
+     "e": "y'all were bringing good news",
+     "g": "εὐηγγελίζεσθε",
+     "l": 11,
+     "ph": "yoo-ayn-geh-LEE-zeh-stheh",
+     "pn": "2p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "they were bringing good news",
+      "they brought good news",
+      "they used to bring good news",
+      "they were preaching",
+      "they preached",
+      "they used to preach"
+     ],
+     "e": "they were bringing good news",
+     "g": "εὐηγγελίζοντο",
+     "l": 11,
+     "ph": "yoo-ayn-geh-LEE-zon-to",
+     "pn": "3p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "I brought good news",
+      "I preached"
+     ],
+     "e": "I brought good news",
+     "g": "εὐηγγελισάμην",
+     "l": 13,
+     "ph": "yoo-ayn-geh-lee-SAH-mayn",
+     "pn": "1s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "you brought good news",
+      "you preached"
+     ],
+     "e": "you brought good news",
+     "g": "εὐηγγελίσω",
+     "l": 13,
+     "ph": "yoo-ayn-geh-LEE-soh",
+     "pn": "2s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "he brought good news",
+      "she brought good news",
+      "it brought good news",
+      "he preached",
+      "she preached",
+      "it preached"
+     ],
+     "e": "he/she/it brought good news",
+     "g": "εὐηγγελίσατο",
+     "l": 13,
+     "ph": "yoo-ayn-geh-LEE-sah-to",
+     "pn": "3s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "we brought good news",
+      "we preached"
+     ],
+     "e": "we brought good news",
+     "g": "εὐηγγελισάμεθα",
+     "l": 13,
+     "ph": "yoo-ayn-geh-lee-SAH-meh-thah",
+     "pn": "1p",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "y'all brought good news",
+      "you all brought good news",
+      "y'all preached",
+      "you all preached"
+     ],
+     "e": "y'all brought good news",
+     "g": "εὐηγγελίσασθε",
+     "l": 13,
+     "ph": "yoo-ayn-geh-LEE-sah-stheh",
+     "pn": "2p",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "they brought good news",
+      "they preached"
+     ],
+     "e": "they brought good news",
+     "g": "εὐηγγελίσαντο",
+     "l": 13,
+     "ph": "yoo-ayn-geh-LEE-sahn-to",
+     "pn": "3p",
+     "t": "am",
+     "tl": "aorist middle"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "e": "(dep.) I sit, live, stay",
+   "g": "κάθημαι",
+   "gen": "",
+   "id": "18:κάθημαι",
+   "m": "κατά (L10, down) + ἧμαι (sit) = \"sit down\"; \"cathedral\" — the church with the bishop's *seat* (καθέδρα)",
+   "p": "verb",
+   "ph": "KAH-thay-mai",
+   "vf": [
+    {
+     "a": [
+      "I sit",
+      "I live",
+      "I stay"
+     ],
+     "e": "I sit",
+     "g": "κάθημαι",
+     "l": 9,
+     "ph": "KAH-thay-mai",
+     "pn": "1s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "you sit",
+      "you live",
+      "you stay"
+     ],
+     "e": "you sit",
+     "g": "κάθῃ",
+     "l": 9,
+     "ph": "KAH-thay",
+     "pn": "2s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "he sits",
+      "she sits",
+      "it sits",
+      "he lives",
+      "she lives",
+      "it lives",
+      "he stays",
+      "she stays",
+      "it stays"
+     ],
+     "e": "he/she/it sits",
+     "g": "κάθηται",
+     "l": 9,
+     "ph": "KAH-thay-tai",
+     "pn": "3s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "we sit",
+      "we live",
+      "we stay"
+     ],
+     "e": "we sit",
+     "g": "καθήμεθα",
+     "l": 9,
+     "ph": "kah-THAY-meh-thah",
+     "pn": "1p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "y'all sit",
+      "you all sit",
+      "y'all live",
+      "you all live",
+      "y'all stay",
+      "you all stay"
+     ],
+     "e": "y'all sit",
+     "g": "κάθησθε",
+     "l": 9,
+     "ph": "KAH-thay-stheh",
+     "pn": "2p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "they sit",
+      "they live",
+      "they stay"
+     ],
+     "e": "they sit",
+     "g": "κάθηνται",
+     "l": 9,
+     "ph": "KAH-thayn-tai",
+     "pn": "3p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "I was sitting",
+      "I sat",
+      "I used to sit",
+      "I was living",
+      "I lived",
+      "I used to live",
+      "I was staying",
+      "I stayed",
+      "I used to stay"
+     ],
+     "e": "I was sitting",
+     "g": "ἐκαθήμην",
+     "l": 11,
+     "ph": "eh-kah-THAY-mayn",
+     "pn": "1s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "you were sitting",
+      "you sat",
+      "you used to sit",
+      "you were living",
+      "you lived",
+      "you used to live",
+      "you were staying",
+      "you stayed",
+      "you used to stay"
+     ],
+     "e": "you were sitting",
+     "g": "ἐκάθησο",
+     "l": 11,
+     "ph": "eh-KAH-thay-so",
+     "pn": "2s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "he was sitting",
+      "she was sitting",
+      "it was sitting",
+      "he sat",
+      "she sat",
+      "it sat",
+      "he used to sit",
+      "she used to sit",
+      "it used to sit",
+      "he was living",
+      "she was living",
+      "it was living",
+      "he lived",
+      "she lived",
+      "it lived",
+      "he used to live",
+      "she used to live",
+      "it used to live",
+      "he was staying",
+      "she was staying",
+      "it was staying",
+      "he stayed",
+      "she stayed",
+      "it stayed",
+      "he used to stay",
+      "she used to stay",
+      "it used to stay"
+     ],
+     "e": "he/she/it was sitting",
+     "g": "ἐκάθητο",
+     "l": 11,
+     "ph": "eh-KAH-thay-to",
+     "pn": "3s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "we were sitting",
+      "we sat",
+      "we used to sit",
+      "we were living",
+      "we lived",
+      "we used to live",
+      "we were staying",
+      "we stayed",
+      "we used to stay"
+     ],
+     "e": "we were sitting",
+     "g": "ἐκαθήμεθα",
+     "l": 11,
+     "ph": "eh-kah-THAY-meh-thah",
+     "pn": "1p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "y'all were sitting",
+      "you all were sitting",
+      "y'all sat",
+      "you all sat",
+      "y'all used to sit",
+      "you all used to sit",
+      "y'all were living",
+      "you all were living",
+      "y'all lived",
+      "you all lived",
+      "y'all used to live",
+      "you all used to live",
+      "y'all were staying",
+      "you all were staying",
+      "y'all stayed",
+      "you all stayed",
+      "y'all used to stay",
+      "you all used to stay"
+     ],
+     "e": "y'all were sitting",
+     "g": "ἐκάθησθε",
+     "l": 11,
+     "ph": "eh-KAH-thay-stheh",
+     "pn": "2p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "they were sitting",
+      "they sat",
+      "they used to sit",
+      "they were living",
+      "they lived",
+      "they used to live",
+      "they were staying",
+      "they stayed",
+      "they used to stay"
+     ],
+     "e": "they were sitting",
+     "g": "ἐκάθηντο",
+     "l": 11,
+     "ph": "eh-KAH-thayn-to",
+     "pn": "3p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "I will sit",
+      "I will live",
+      "I will stay"
+     ],
+     "e": "I will sit",
+     "g": "καθήσομαι",
+     "l": 12,
+     "ph": "kah-THAY-so-mai",
+     "pn": "1s",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "you will sit",
+      "you will live",
+      "you will stay"
+     ],
+     "e": "you will sit",
+     "g": "καθήσῃ",
+     "l": 12,
+     "ph": "kah-THAY-say",
+     "pn": "2s",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "he will sit",
+      "she will sit",
+      "it will sit",
+      "he will live",
+      "she will live",
+      "it will live",
+      "he will stay",
+      "she will stay",
+      "it will stay"
+     ],
+     "e": "he/she/it will sit",
+     "g": "καθήσεται",
+     "l": 12,
+     "ph": "kah-THAY-seh-tai",
+     "pn": "3s",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "we will sit",
+      "we will live",
+      "we will stay"
+     ],
+     "e": "we will sit",
+     "g": "καθησόμεθα",
+     "l": 12,
+     "ph": "kah-thay-SO-meh-thah",
+     "pn": "1p",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "y'all will sit",
+      "you all will sit",
+      "y'all will live",
+      "you all will live",
+      "y'all will stay",
+      "you all will stay"
+     ],
+     "e": "y'all will sit",
+     "g": "καθήσεσθε",
+     "l": 12,
+     "ph": "kah-THAY-seh-stheh",
+     "pn": "2p",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "they will sit",
+      "they will live",
+      "they will stay"
+     ],
+     "e": "they will sit",
+     "g": "καθήσονται",
+     "l": 12,
+     "ph": "kah-THAY-son-tai",
+     "pn": "3p",
+     "t": "fm",
+     "tl": "future middle"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "e": "(dep.) I reckon, consider",
+   "g": "λογίζομαι",
+   "gen": "",
+   "id": "18:λογίζομαι",
+   "m": "λόγος (L4, word, \"logic\") made into a verb: use your *logic* to *reckon* and *consider*; Abraham's faith \"*was reckoned*\" (ἐλογίσθη) to him as righteousness (Rom 4:3)",
+   "p": "verb",
+   "ph": "lo-GEE-zo-mai",
+   "vf": [
+    {
+     "a": [
+      "I reckon",
+      "I consider"
+     ],
+     "e": "I reckon",
+     "g": "λογίζομαι",
+     "l": 9,
+     "ph": "lo-GEE-zo-mai",
+     "pn": "1s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "you reckon",
+      "you consider"
+     ],
+     "e": "you reckon",
+     "g": "λογίζῃ",
+     "l": 9,
+     "ph": "lo-GEE-zay",
+     "pn": "2s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "he reckons",
+      "she reckons",
+      "it reckons",
+      "he considers",
+      "she considers",
+      "it considers"
+     ],
+     "e": "he/she/it reckons",
+     "g": "λογίζεται",
+     "l": 9,
+     "ph": "lo-GEE-zeh-tai",
+     "pn": "3s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "we reckon",
+      "we consider"
+     ],
+     "e": "we reckon",
+     "g": "λογιζόμεθα",
+     "l": 9,
+     "ph": "lo-gee-ZO-meh-thah",
+     "pn": "1p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "y'all reckon",
+      "you all reckon",
+      "y'all consider",
+      "you all consider"
+     ],
+     "e": "y'all reckon",
+     "g": "λογίζεσθε",
+     "l": 9,
+     "ph": "lo-GEE-zeh-stheh",
+     "pn": "2p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "they reckon",
+      "they consider"
+     ],
+     "e": "they reckon",
+     "g": "λογίζονται",
+     "l": 9,
+     "ph": "lo-GEE-zon-tai",
+     "pn": "3p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "I was reckoning",
+      "I reckoned",
+      "I used to reckon",
+      "I was considering",
+      "I considered",
+      "I used to consider"
+     ],
+     "e": "I was reckoning",
+     "g": "ἐλογιζόμην",
+     "l": 11,
+     "ph": "eh-lo-gee-ZO-mayn",
+     "pn": "1s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "you were reckoning",
+      "you reckoned",
+      "you used to reckon",
+      "you were considering",
+      "you considered",
+      "you used to consider"
+     ],
+     "e": "you were reckoning",
+     "g": "ἐλογίζου",
+     "l": 11,
+     "ph": "eh-lo-GEE-zoo",
+     "pn": "2s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "he was reckoning",
+      "she was reckoning",
+      "it was reckoning",
+      "he reckoned",
+      "she reckoned",
+      "it reckoned",
+      "he used to reckon",
+      "she used to reckon",
+      "it used to reckon",
+      "he was considering",
+      "she was considering",
+      "it was considering",
+      "he considered",
+      "she considered",
+      "it considered",
+      "he used to consider",
+      "she used to consider",
+      "it used to consider"
+     ],
+     "e": "he/she/it was reckoning",
+     "g": "ἐλογίζετο",
+     "l": 11,
+     "ph": "eh-lo-GEE-zeh-to",
+     "pn": "3s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "we were reckoning",
+      "we reckoned",
+      "we used to reckon",
+      "we were considering",
+      "we considered",
+      "we used to consider"
+     ],
+     "e": "we were reckoning",
+     "g": "ἐλογιζόμεθα",
+     "l": 11,
+     "ph": "eh-lo-gee-ZO-meh-thah",
+     "pn": "1p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "y'all were reckoning",
+      "you all were reckoning",
+      "y'all reckoned",
+      "you all reckoned",
+      "y'all used to reckon",
+      "you all used to reckon",
+      "y'all were considering",
+      "you all were considering",
+      "y'all considered",
+      "you all considered",
+      "y'all used to consider",
+      "you all used to consider"
+     ],
+     "e": "y'all were reckoning",
+     "g": "ἐλογίζεσθε",
+     "l": 11,
+     "ph": "eh-lo-GEE-zeh-stheh",
+     "pn": "2p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "they were reckoning",
+      "they reckoned",
+      "they used to reckon",
+      "they were considering",
+      "they considered",
+      "they used to consider"
+     ],
+     "e": "they were reckoning",
+     "g": "ἐλογίζοντο",
+     "l": 11,
+     "ph": "eh-lo-GEE-zon-to",
+     "pn": "3p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "I was reckoned",
+      "I was considered"
+     ],
+     "e": "I was reckoned",
+     "g": "ἐλογίσθην",
+     "l": 16,
+     "ph": "eh-lo-GEE-sthayn",
+     "pn": "1s",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "you were reckoned",
+      "you were considered"
+     ],
+     "e": "you were reckoned",
+     "g": "ἐλογίσθης",
+     "l": 16,
+     "ph": "eh-lo-GEE-sthays",
+     "pn": "2s",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "he was reckoned",
+      "she was reckoned",
+      "it was reckoned",
+      "he was considered",
+      "she was considered",
+      "it was considered"
+     ],
+     "e": "he/she/it was reckoned",
+     "g": "ἐλογίσθη",
+     "l": 16,
+     "ph": "eh-lo-GEE-sthay",
+     "pn": "3s",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "we were reckoned",
+      "we were considered"
+     ],
+     "e": "we were reckoned",
+     "g": "ἐλογίσθημεν",
+     "l": 16,
+     "ph": "eh-lo-GEE-sthay-mehn",
+     "pn": "1p",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "y'all were reckoned",
+      "you all were reckoned",
+      "y'all were considered",
+      "you all were considered"
+     ],
+     "e": "y'all were reckoned",
+     "g": "ἐλογίσθητε",
+     "l": 16,
+     "ph": "eh-lo-GEE-sthay-teh",
+     "pn": "2p",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "they were reckoned",
+      "they were considered"
+     ],
+     "e": "they were reckoned",
+     "g": "ἐλογίσθησαν",
+     "l": 16,
+     "ph": "eh-lo-GEE-sthay-sahn",
+     "pn": "3p",
+     "t": "ap",
+     "tl": "aorist passive"
+    },
+    {
+     "a": [
+      "I will be reckoned",
+      "I will be considered"
+     ],
+     "e": "I will be reckoned",
+     "g": "λογισθήσομαι",
+     "l": 16,
+     "ph": "lo-gee-STHAY-so-mai",
+     "pn": "1s",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "you will be reckoned",
+      "you will be considered"
+     ],
+     "e": "you will be reckoned",
+     "g": "λογισθήσῃ",
+     "l": 16,
+     "ph": "lo-gee-STHAY-say",
+     "pn": "2s",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "he will be reckoned",
+      "she will be reckoned",
+      "it will be reckoned",
+      "he will be considered",
+      "she will be considered",
+      "it will be considered"
+     ],
+     "e": "he/she/it will be reckoned",
+     "g": "λογισθήσεται",
+     "l": 16,
+     "ph": "lo-gee-STHAY-seh-tai",
+     "pn": "3s",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "we will be reckoned",
+      "we will be considered"
+     ],
+     "e": "we will be reckoned",
+     "g": "λογισθησόμεθα",
+     "l": 16,
+     "ph": "lo-gee-sthay-SO-meh-thah",
+     "pn": "1p",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "y'all will be reckoned",
+      "you all will be reckoned",
+      "y'all will be considered",
+      "you all will be considered"
+     ],
+     "e": "y'all will be reckoned",
+     "g": "λογισθήσεσθε",
+     "l": 16,
+     "ph": "lo-gee-STHAY-seh-stheh",
+     "pn": "2p",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "they will be reckoned",
+      "they will be considered"
+     ],
+     "e": "they will be reckoned",
+     "g": "λογισθήσονται",
+     "l": 16,
+     "ph": "lo-gee-STHAY-son-tai",
+     "pn": "3p",
+     "t": "fp",
+     "tl": "future passive"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "e": "not (the usual negative for non-indicative moods)",
+   "g": "μή",
+   "gen": "",
+   "id": "18:μή",
+   "m": "the partner of οὐ (L2): οὐ says *not* to facts (indicative), μή says *not* everywhere else; sounds like \"may\" — \"you *may* *not*!\"",
+   "p": "conjunction",
+   "ph": "may"
+  },
+  {
+   "c": "",
+   "e": "I am, exist (τὰ ὑπάρχοντα, possessions, belongings)",
+   "g": "ὑπάρχω",
+   "gen": "",
+   "id": "18:ὑπάρχω",
+   "m": "ὑπό (L9, under) + ἄρχω (L9, I begin): what lies *under* from the beginning simply *is*, *exists*; what is \"under\" your name = your *possessions*",
+   "p": "verb",
+   "ph": "hü-PAHR-khoh",
+   "vf": [
+    {
+     "a": [
+      "I am",
+      "I exist"
+     ],
+     "e": "I am",
+     "g": "ὑπάρχω",
+     "l": 2,
+     "ph": "hü-PAHR-khoh",
+     "pn": "1s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "you are",
+      "you exist"
+     ],
+     "e": "you are",
+     "g": "ὑπάρχεις",
+     "l": 2,
+     "ph": "hü-PAHR-khays",
+     "pn": "2s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "he is",
+      "she is",
+      "it is",
+      "he exists",
+      "she exists",
+      "it exists"
+     ],
+     "e": "he/she/it is",
+     "g": "ὑπάρχει",
+     "l": 2,
+     "ph": "hü-PAHR-khay",
+     "pn": "3s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "we are",
+      "we exist"
+     ],
+     "e": "we are",
+     "g": "ὑπάρχομεν",
+     "l": 2,
+     "ph": "hü-PAHR-kho-mehn",
+     "pn": "1p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "y'all are",
+      "you all are",
+      "y'all exist",
+      "you all exist"
+     ],
+     "e": "y'all are",
+     "g": "ὑπάρχετε",
+     "l": 2,
+     "ph": "hü-PAHR-kheh-teh",
+     "pn": "2p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "they are",
+      "they exist"
+     ],
+     "e": "they are",
+     "g": "ὑπάρχουσιν",
+     "l": 2,
+     "ph": "hü-PAHR-khoo-seen",
+     "pn": "3p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "I was",
+      "I was existing",
+      "I existed",
+      "I used to exist",
+      "they were",
+      "they were existing",
+      "they existed",
+      "they used to exist"
+     ],
+     "e": "I was / they were",
+     "g": "ὑπῆρχον",
+     "l": 10,
+     "ph": "hü-PAYR-khon",
+     "pn": "1s/3p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "you were",
+      "you were existing",
+      "you existed",
+      "you used to exist"
+     ],
+     "e": "you were",
+     "g": "ὑπῆρχες",
+     "l": 10,
+     "ph": "hü-PAYR-khehs",
+     "pn": "2s",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "he was",
+      "she was",
+      "it was",
+      "he was existing",
+      "she was existing",
+      "it was existing",
+      "he existed",
+      "she existed",
+      "it existed",
+      "he used to exist",
+      "she used to exist",
+      "it used to exist"
+     ],
+     "e": "he/she/it was",
+     "g": "ὑπῆρχεν",
+     "l": 10,
+     "ph": "hü-PAYR-khehn",
+     "pn": "3s",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "we were",
+      "we were existing",
+      "we existed",
+      "we used to exist"
+     ],
+     "e": "we were",
+     "g": "ὑπήρχομεν",
+     "l": 10,
+     "ph": "hü-PAYR-kho-mehn",
+     "pn": "1p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "y'all were",
+      "you all were",
+      "y'all were existing",
+      "you all were existing",
+      "y'all existed",
+      "you all existed",
+      "y'all used to exist",
+      "you all used to exist"
+     ],
+     "e": "y'all were",
+     "g": "ὑπήρχετε",
+     "l": 10,
+     "ph": "hü-PAYR-kheh-teh",
+     "pn": "2p",
+     "t": "ia"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "e": "being (present participle of εἰμί) (→ ontology)",
+   "g": "ὤν, οὖσα, ὄν",
+   "gen": "",
+   "id": "18:ὤν",
+   "m": "\"ontology\" — the study of *being*, from the stem ὀντ- (gen. ὄντος); εἰμί (L7, I am) → ὤν, \"*being*\"",
+   "p": "adjective",
+   "ph": "ohn, OO-sah, on"
+  }
+ ]
+}

@@ -1,0 +1,2581 @@
+{
+ "n": 19,
+ "title": "Aorist Participles",
+ "words": [
+  {
+   "c": "",
+   "e": "I greet, salute",
+   "g": "ἀσπάζομαι",
+   "gen": "",
+   "id": "19:ἀσπάζομαι",
+   "m": "middle form, active meaning, like ἔρχομαι (L9); sounds like \"ah, *spa*!\" — you *greet* your friends at the spa; Paul's letters end with ἀσπάζεται ὑμᾶς, \"he *greets* you\"",
+   "p": "verb",
+   "ph": "ah-SPAH-zo-mai",
+   "vf": [
+    {
+     "a": [
+      "I greet",
+      "I salute"
+     ],
+     "e": "I greet",
+     "g": "ἀσπάζομαι",
+     "l": 9,
+     "ph": "ah-SPAH-zo-mai",
+     "pn": "1s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "you greet",
+      "you salute"
+     ],
+     "e": "you greet",
+     "g": "ἀσπάζῃ",
+     "l": 9,
+     "ph": "ah-SPAH-zay",
+     "pn": "2s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "he greets",
+      "she greets",
+      "it greets",
+      "he salutes",
+      "she salutes",
+      "it salutes"
+     ],
+     "e": "he/she/it greets",
+     "g": "ἀσπάζεται",
+     "l": 9,
+     "ph": "ah-SPAH-zeh-tai",
+     "pn": "3s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "we greet",
+      "we salute"
+     ],
+     "e": "we greet",
+     "g": "ἀσπαζόμεθα",
+     "l": 9,
+     "ph": "ah-spah-ZO-meh-thah",
+     "pn": "1p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "y'all greet",
+      "you all greet",
+      "y'all salute",
+      "you all salute"
+     ],
+     "e": "y'all greet",
+     "g": "ἀσπάζεσθε",
+     "l": 9,
+     "ph": "ah-SPAH-zeh-stheh",
+     "pn": "2p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "they greet",
+      "they salute"
+     ],
+     "e": "they greet",
+     "g": "ἀσπάζονται",
+     "l": 9,
+     "ph": "ah-SPAH-zon-tai",
+     "pn": "3p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "I was greeting",
+      "I greeted",
+      "I used to greet",
+      "I was saluting",
+      "I saluted",
+      "I used to salute"
+     ],
+     "e": "I was greeting",
+     "g": "ἠσπαζόμην",
+     "l": 11,
+     "ph": "ay-spah-ZO-mayn",
+     "pn": "1s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "you were greeting",
+      "you greeted",
+      "you used to greet",
+      "you were saluting",
+      "you saluted",
+      "you used to salute"
+     ],
+     "e": "you were greeting",
+     "g": "ἠσπάζου",
+     "l": 11,
+     "ph": "ay-SPAH-zoo",
+     "pn": "2s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "he was greeting",
+      "she was greeting",
+      "it was greeting",
+      "he greeted",
+      "she greeted",
+      "it greeted",
+      "he used to greet",
+      "she used to greet",
+      "it used to greet",
+      "he was saluting",
+      "she was saluting",
+      "it was saluting",
+      "he saluted",
+      "she saluted",
+      "it saluted",
+      "he used to salute",
+      "she used to salute",
+      "it used to salute"
+     ],
+     "e": "he/she/it was greeting",
+     "g": "ἠσπάζετο",
+     "l": 11,
+     "ph": "ay-SPAH-zeh-to",
+     "pn": "3s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "we were greeting",
+      "we greeted",
+      "we used to greet",
+      "we were saluting",
+      "we saluted",
+      "we used to salute"
+     ],
+     "e": "we were greeting",
+     "g": "ἠσπαζόμεθα",
+     "l": 11,
+     "ph": "ay-spah-ZO-meh-thah",
+     "pn": "1p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "y'all were greeting",
+      "you all were greeting",
+      "y'all greeted",
+      "you all greeted",
+      "y'all used to greet",
+      "you all used to greet",
+      "y'all were saluting",
+      "you all were saluting",
+      "y'all saluted",
+      "you all saluted",
+      "y'all used to salute",
+      "you all used to salute"
+     ],
+     "e": "y'all were greeting",
+     "g": "ἠσπάζεσθε",
+     "l": 11,
+     "ph": "ay-SPAH-zeh-stheh",
+     "pn": "2p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "they were greeting",
+      "they greeted",
+      "they used to greet",
+      "they were saluting",
+      "they saluted",
+      "they used to salute"
+     ],
+     "e": "they were greeting",
+     "g": "ἠσπάζοντο",
+     "l": 11,
+     "ph": "ay-SPAH-zon-to",
+     "pn": "3p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "I greeted",
+      "I saluted"
+     ],
+     "e": "I greeted",
+     "g": "ἠσπασάμην",
+     "l": 13,
+     "ph": "ay-spah-SAH-mayn",
+     "pn": "1s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "you greeted",
+      "you saluted"
+     ],
+     "e": "you greeted",
+     "g": "ἠσπάσω",
+     "l": 13,
+     "ph": "ay-SPAH-soh",
+     "pn": "2s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "he greeted",
+      "she greeted",
+      "it greeted",
+      "he saluted",
+      "she saluted",
+      "it saluted"
+     ],
+     "e": "he/she/it greeted",
+     "g": "ἠσπάσατο",
+     "l": 13,
+     "ph": "ay-SPAH-sah-to",
+     "pn": "3s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "we greeted",
+      "we saluted"
+     ],
+     "e": "we greeted",
+     "g": "ἠσπασάμεθα",
+     "l": 13,
+     "ph": "ay-spah-SAH-meh-thah",
+     "pn": "1p",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "y'all greeted",
+      "you all greeted",
+      "y'all saluted",
+      "you all saluted"
+     ],
+     "e": "y'all greeted",
+     "g": "ἠσπάσασθε",
+     "l": 13,
+     "ph": "ay-SPAH-sah-stheh",
+     "pn": "2p",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "they greeted",
+      "they saluted"
+     ],
+     "e": "they greeted",
+     "g": "ἠσπάσαντο",
+     "l": 13,
+     "ph": "ay-SPAH-sahn-to",
+     "pn": "3p",
+     "t": "am",
+     "tl": "aorist middle"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "e": "I sit; seat (trans.) (→ cathedral)",
+   "g": "καθίζω",
+   "gen": "",
+   "id": "19:καθίζω",
+   "m": "κατά (L7, down) + ἵζω (sit) = \"sit down\"; \"cathedral\" — the church with the bishop's *seat*; twin of κάθημαι (L18): καθίζω is the act of *sitting down*, κάθημαι being seated",
+   "p": "verb",
+   "ph": "kah-THEE-zoh",
+   "vf": [
+    {
+     "a": [
+      "I sit",
+      "I seat"
+     ],
+     "e": "I sit",
+     "g": "καθίζω",
+     "l": 2,
+     "ph": "kah-THEE-zoh",
+     "pn": "1s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "you sit",
+      "you seat"
+     ],
+     "e": "you sit",
+     "g": "καθίζεις",
+     "l": 2,
+     "ph": "kah-THEE-zays",
+     "pn": "2s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "he sits",
+      "she sits",
+      "it sits",
+      "he seats",
+      "she seats",
+      "it seats"
+     ],
+     "e": "he/she/it sits",
+     "g": "καθίζει",
+     "l": 2,
+     "ph": "kah-THEE-zay",
+     "pn": "3s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "we sit",
+      "we seat"
+     ],
+     "e": "we sit",
+     "g": "καθίζομεν",
+     "l": 2,
+     "ph": "kah-THEE-zo-mehn",
+     "pn": "1p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "y'all sit",
+      "you all sit",
+      "y'all seat",
+      "you all seat"
+     ],
+     "e": "y'all sit",
+     "g": "καθίζετε",
+     "l": 2,
+     "ph": "kah-THEE-zeh-teh",
+     "pn": "2p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "they sit",
+      "they seat"
+     ],
+     "e": "they sit",
+     "g": "καθίζουσιν",
+     "l": 2,
+     "ph": "kah-THEE-zoo-seen",
+     "pn": "3p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "I was sitting",
+      "I sat",
+      "I used to sit",
+      "I was seating",
+      "I seated",
+      "I used to seat",
+      "they were sitting",
+      "they sat",
+      "they used to sit",
+      "they were seating",
+      "they seated",
+      "they used to seat"
+     ],
+     "e": "I was sitting / they were sitting",
+     "g": "ἐκάθιζον",
+     "l": 10,
+     "ph": "eh-KAH-thee-zon",
+     "pn": "1s/3p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "you were sitting",
+      "you sat",
+      "you used to sit",
+      "you were seating",
+      "you seated",
+      "you used to seat"
+     ],
+     "e": "you were sitting",
+     "g": "ἐκάθιζες",
+     "l": 10,
+     "ph": "eh-KAH-thee-zehs",
+     "pn": "2s",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "he was sitting",
+      "she was sitting",
+      "it was sitting",
+      "he sat",
+      "she sat",
+      "it sat",
+      "he used to sit",
+      "she used to sit",
+      "it used to sit",
+      "he was seating",
+      "she was seating",
+      "it was seating",
+      "he seated",
+      "she seated",
+      "it seated",
+      "he used to seat",
+      "she used to seat",
+      "it used to seat"
+     ],
+     "e": "he/she/it was sitting",
+     "g": "ἐκάθιζεν",
+     "l": 10,
+     "ph": "eh-KAH-thee-zehn",
+     "pn": "3s",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "we were sitting",
+      "we sat",
+      "we used to sit",
+      "we were seating",
+      "we seated",
+      "we used to seat"
+     ],
+     "e": "we were sitting",
+     "g": "ἐκαθίζομεν",
+     "l": 10,
+     "ph": "eh-kah-THEE-zo-mehn",
+     "pn": "1p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "y'all were sitting",
+      "you all were sitting",
+      "y'all sat",
+      "you all sat",
+      "y'all used to sit",
+      "you all used to sit",
+      "y'all were seating",
+      "you all were seating",
+      "y'all seated",
+      "you all seated",
+      "y'all used to seat",
+      "you all used to seat"
+     ],
+     "e": "y'all were sitting",
+     "g": "ἐκαθίζετε",
+     "l": 10,
+     "ph": "eh-kah-THEE-zeh-teh",
+     "pn": "2p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "I will sit",
+      "I will seat"
+     ],
+     "e": "I will sit",
+     "g": "καθίσω",
+     "l": 12,
+     "ph": "kah-THEE-soh",
+     "pn": "1s",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "you will sit",
+      "you will seat"
+     ],
+     "e": "you will sit",
+     "g": "καθίσεις",
+     "l": 12,
+     "ph": "kah-THEE-says",
+     "pn": "2s",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "he will sit",
+      "she will sit",
+      "it will sit",
+      "he will seat",
+      "she will seat",
+      "it will seat"
+     ],
+     "e": "he/she/it will sit",
+     "g": "καθίσει",
+     "l": 12,
+     "ph": "kah-THEE-say",
+     "pn": "3s",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "we will sit",
+      "we will seat"
+     ],
+     "e": "we will sit",
+     "g": "καθίσομεν",
+     "l": 12,
+     "ph": "kah-THEE-so-mehn",
+     "pn": "1p",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "y'all will sit",
+      "you all will sit",
+      "y'all will seat",
+      "you all will seat"
+     ],
+     "e": "y'all will sit",
+     "g": "καθίσετε",
+     "l": 12,
+     "ph": "kah-THEE-seh-teh",
+     "pn": "2p",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "they will sit",
+      "they will seat"
+     ],
+     "e": "they will sit",
+     "g": "καθίσουσιν",
+     "l": 12,
+     "ph": "kah-THEE-soo-seen",
+     "pn": "3p",
+     "t": "fa",
+     "tl": "future active"
+    },
+    {
+     "a": [
+      "I sat",
+      "I seated"
+     ],
+     "e": "I sat",
+     "g": "ἐκάθισα",
+     "l": 13,
+     "ph": "eh-KAH-thee-sah",
+     "pn": "1s",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "you sat",
+      "you seated"
+     ],
+     "e": "you sat",
+     "g": "ἐκάθισας",
+     "l": 13,
+     "ph": "eh-KAH-thee-sahs",
+     "pn": "2s",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "he sat",
+      "she sat",
+      "it sat",
+      "he seated",
+      "she seated",
+      "it seated"
+     ],
+     "e": "he/she/it sat",
+     "g": "ἐκάθισεν",
+     "l": 13,
+     "ph": "eh-KAH-thee-sehn",
+     "pn": "3s",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "we sat",
+      "we seated"
+     ],
+     "e": "we sat",
+     "g": "ἐκαθίσαμεν",
+     "l": 13,
+     "ph": "eh-kah-THEE-sah-mehn",
+     "pn": "1p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "y'all sat",
+      "you all sat",
+      "y'all seated",
+      "you all seated"
+     ],
+     "e": "y'all sat",
+     "g": "ἐκαθίσατε",
+     "l": 13,
+     "ph": "eh-kah-THEE-sah-teh",
+     "pn": "2p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "they sat",
+      "they seated"
+     ],
+     "e": "they sat",
+     "g": "ἐκάθισαν",
+     "l": 13,
+     "ph": "eh-KAH-thee-sahn",
+     "pn": "3p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "I have sat",
+      "I have seated"
+     ],
+     "e": "I have sat",
+     "g": "κεκάθικα",
+     "l": 15,
+     "ph": "keh-KAH-thee-kah",
+     "pn": "1s",
+     "t": "xa",
+     "tl": "perfect active"
+    },
+    {
+     "a": [
+      "you have sat",
+      "you have seated"
+     ],
+     "e": "you have sat",
+     "g": "κεκάθικας",
+     "l": 15,
+     "ph": "keh-KAH-thee-kahs",
+     "pn": "2s",
+     "t": "xa",
+     "tl": "perfect active"
+    },
+    {
+     "a": [
+      "he has sat",
+      "she has sat",
+      "it has sat",
+      "he has seated",
+      "she has seated",
+      "it has seated"
+     ],
+     "e": "he/she/it has sat",
+     "g": "κεκάθικεν",
+     "l": 15,
+     "ph": "keh-KAH-thee-kehn",
+     "pn": "3s",
+     "t": "xa",
+     "tl": "perfect active"
+    },
+    {
+     "a": [
+      "we have sat",
+      "we have seated"
+     ],
+     "e": "we have sat",
+     "g": "κεκαθίκαμεν",
+     "l": 15,
+     "ph": "keh-kah-THEE-kah-mehn",
+     "pn": "1p",
+     "t": "xa",
+     "tl": "perfect active"
+    },
+    {
+     "a": [
+      "y'all have sat",
+      "you all have sat",
+      "y'all have seated",
+      "you all have seated"
+     ],
+     "e": "y'all have sat",
+     "g": "κεκαθίκατε",
+     "l": 15,
+     "ph": "keh-kah-THEE-kah-teh",
+     "pn": "2p",
+     "t": "xa",
+     "tl": "perfect active"
+    },
+    {
+     "a": [
+      "they have sat",
+      "they have seated"
+     ],
+     "e": "they have sat",
+     "g": "κεκαθίκασιν",
+     "l": 15,
+     "ph": "keh-kah-THEE-kah-seen",
+     "pn": "3p",
+     "t": "xa",
+     "tl": "perfect active"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "d": 3,
+   "e": "mother (→ maternal)",
+   "f": {
+    "acc": "τὴν μητέρα",
+    "dat": "τῇ μητρί",
+    "gen": "τῆς μητρός"
+   },
+   "fp": {
+    "acc": "tayn may-TEH-rah",
+    "dat": "tay may-TREE",
+    "gen": "tays may-TROS"
+   },
+   "g": "μήτηρ, μητρός, ἡ",
+   "gen": "f",
+   "id": "19:μήτηρ",
+   "m": "\"maternal,\" \"matriarch\" — of a *mother*; like ἀνήρ → ἀνδρός (L17) the stem vowel ε drops out in the genitive: μήτηρ → μητρός",
+   "nf": [
+    {
+     "a": [
+      "the mother"
+     ],
+     "ab": [
+      "mother"
+     ],
+     "b": "μήτηρ",
+     "cn": "ns",
+     "e": "the mother",
+     "g": "ἡ μήτηρ",
+     "l": 17,
+     "ph": "hay MAY-tayr"
+    },
+    {
+     "a": [
+      "of the mother"
+     ],
+     "ab": [
+      "mother"
+     ],
+     "b": "μητρός",
+     "cn": "gs",
+     "e": "of the mother",
+     "g": "τῆς μητρός",
+     "l": 17,
+     "ph": "tays may-TROS"
+    },
+    {
+     "a": [
+      "to the mother",
+      "for the mother",
+      "in the mother",
+      "by the mother",
+      "with the mother"
+     ],
+     "ab": [
+      "mother"
+     ],
+     "b": "μητρί",
+     "cn": "ds",
+     "e": "to/for the mother",
+     "g": "τῇ μητρί",
+     "l": 17,
+     "ph": "tay may-TREE"
+    },
+    {
+     "a": [
+      "the mother"
+     ],
+     "ab": [
+      "mother"
+     ],
+     "b": "μητέρα",
+     "cn": "as",
+     "e": "the mother",
+     "g": "τὴν μητέρα",
+     "l": 17,
+     "ph": "tayn may-TEH-rah"
+    },
+    {
+     "a": [
+      "the mothers"
+     ],
+     "ab": [
+      "mothers"
+     ],
+     "b": "μητέρες",
+     "cn": "np",
+     "e": "the mothers",
+     "g": "αἱ μητέρες",
+     "l": 17,
+     "ph": "hai may-TEH-rehs"
+    },
+    {
+     "a": [
+      "of the mothers"
+     ],
+     "ab": [
+      "mothers"
+     ],
+     "b": "μητέρων",
+     "cn": "gp",
+     "e": "of the mothers",
+     "g": "τῶν μητέρων",
+     "l": 17,
+     "ph": "tohn may-TEH-rohn"
+    },
+    {
+     "a": [
+      "to the mothers",
+      "for the mothers",
+      "in the mothers",
+      "by the mothers",
+      "with the mothers"
+     ],
+     "ab": [
+      "mothers"
+     ],
+     "b": "μητράσιν",
+     "cn": "dp",
+     "e": "to/for the mothers",
+     "g": "ταῖς μητράσιν",
+     "l": 17,
+     "ph": "tais may-TRAH-seen"
+    },
+    {
+     "a": [
+      "the mothers"
+     ],
+     "ab": [
+      "mothers"
+     ],
+     "b": "μητέρας",
+     "cn": "ap",
+     "e": "the mothers",
+     "g": "τὰς μητέρας",
+     "l": 17,
+     "ph": "tahs may-TEH-rahs"
+    }
+   ],
+   "p": "noun",
+   "ph": "MAY-tayr, may-TROS, hay"
+  },
+  {
+   "c": "",
+   "e": "I come, arrive",
+   "g": "παραγίνομαι",
+   "gen": "",
+   "id": "19:παραγίνομαι",
+   "m": "παρά (L10, beside) + γίνομαι (L9, I become): to *come to be beside* someone = *arrive*; aorist παρεγενόμην, built like ἐγενόμην, the 2nd aorist of γίνομαι",
+   "p": "verb",
+   "ph": "pah-rah-GEE-no-mai",
+   "vf": [
+    {
+     "a": [
+      "I come",
+      "I arrive"
+     ],
+     "e": "I come",
+     "g": "παραγίνομαι",
+     "l": 9,
+     "ph": "pah-rah-GEE-no-mai",
+     "pn": "1s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "you come",
+      "you arrive"
+     ],
+     "e": "you come",
+     "g": "παραγίνῃ",
+     "l": 9,
+     "ph": "pah-rah-GEE-nay",
+     "pn": "2s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "he comes",
+      "she comes",
+      "it comes",
+      "he arrives",
+      "she arrives",
+      "it arrives"
+     ],
+     "e": "he/she/it comes",
+     "g": "παραγίνεται",
+     "l": 9,
+     "ph": "pah-rah-GEE-neh-tai",
+     "pn": "3s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "we come",
+      "we arrive"
+     ],
+     "e": "we come",
+     "g": "παραγινόμεθα",
+     "l": 9,
+     "ph": "pah-rah-gee-NO-meh-thah",
+     "pn": "1p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "y'all come",
+      "you all come",
+      "y'all arrive",
+      "you all arrive"
+     ],
+     "e": "y'all come",
+     "g": "παραγίνεσθε",
+     "l": 9,
+     "ph": "pah-rah-GEE-neh-stheh",
+     "pn": "2p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "they come",
+      "they arrive"
+     ],
+     "e": "they come",
+     "g": "παραγίνονται",
+     "l": 9,
+     "ph": "pah-rah-GEE-non-tai",
+     "pn": "3p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "I was coming",
+      "I came",
+      "I used to come",
+      "I was arriving",
+      "I arrived",
+      "I used to arrive"
+     ],
+     "e": "I was coming",
+     "g": "παρεγινόμην",
+     "l": 11,
+     "ph": "pah-reh-gee-NO-mayn",
+     "pn": "1s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "you were coming",
+      "you came",
+      "you used to come",
+      "you were arriving",
+      "you arrived",
+      "you used to arrive"
+     ],
+     "e": "you were coming",
+     "g": "παρεγίνου",
+     "l": 11,
+     "ph": "pah-reh-GEE-noo",
+     "pn": "2s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "he was coming",
+      "she was coming",
+      "it was coming",
+      "he came",
+      "she came",
+      "it came",
+      "he used to come",
+      "she used to come",
+      "it used to come",
+      "he was arriving",
+      "she was arriving",
+      "it was arriving",
+      "he arrived",
+      "she arrived",
+      "it arrived",
+      "he used to arrive",
+      "she used to arrive",
+      "it used to arrive"
+     ],
+     "e": "he/she/it was coming",
+     "g": "παρεγίνετο",
+     "l": 11,
+     "ph": "pah-reh-GEE-neh-to",
+     "pn": "3s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "we were coming",
+      "we came",
+      "we used to come",
+      "we were arriving",
+      "we arrived",
+      "we used to arrive"
+     ],
+     "e": "we were coming",
+     "g": "παρεγινόμεθα",
+     "l": 11,
+     "ph": "pah-reh-gee-NO-meh-thah",
+     "pn": "1p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "y'all were coming",
+      "you all were coming",
+      "y'all came",
+      "you all came",
+      "y'all used to come",
+      "you all used to come",
+      "y'all were arriving",
+      "you all were arriving",
+      "y'all arrived",
+      "you all arrived",
+      "y'all used to arrive",
+      "you all used to arrive"
+     ],
+     "e": "y'all were coming",
+     "g": "παρεγίνεσθε",
+     "l": 11,
+     "ph": "pah-reh-GEE-neh-stheh",
+     "pn": "2p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "they were coming",
+      "they came",
+      "they used to come",
+      "they were arriving",
+      "they arrived",
+      "they used to arrive"
+     ],
+     "e": "they were coming",
+     "g": "παρεγίνοντο",
+     "l": 11,
+     "ph": "pah-reh-GEE-non-to",
+     "pn": "3p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "I came",
+      "I arrived"
+     ],
+     "e": "I came",
+     "g": "παρεγενόμην",
+     "l": 14,
+     "ph": "pah-reh-geh-NO-mayn",
+     "pn": "1s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "you came",
+      "you arrived"
+     ],
+     "e": "you came",
+     "g": "παρεγένου",
+     "l": 14,
+     "ph": "pah-reh-GEH-noo",
+     "pn": "2s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "he came",
+      "she came",
+      "it came",
+      "he arrived",
+      "she arrived",
+      "it arrived"
+     ],
+     "e": "he/she/it came",
+     "g": "παρεγένετο",
+     "l": 14,
+     "ph": "pah-reh-GEH-neh-to",
+     "pn": "3s",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "we came",
+      "we arrived"
+     ],
+     "e": "we came",
+     "g": "παρεγενόμεθα",
+     "l": 14,
+     "ph": "pah-reh-geh-NO-meh-thah",
+     "pn": "1p",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "y'all came",
+      "you all came",
+      "y'all arrived",
+      "you all arrived"
+     ],
+     "e": "y'all came",
+     "g": "παρεγένεσθε",
+     "l": 14,
+     "ph": "pah-reh-GEH-neh-stheh",
+     "pn": "2p",
+     "t": "am",
+     "tl": "aorist middle"
+    },
+    {
+     "a": [
+      "they came",
+      "they arrived"
+     ],
+     "e": "they came",
+     "g": "παρεγένοντο",
+     "l": 14,
+     "ph": "pah-reh-GEH-non-to",
+     "pn": "3p",
+     "t": "am",
+     "tl": "aorist middle"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "e": "I receive, take along",
+   "g": "παραλαμβάνω",
+   "gen": "",
+   "id": "19:παραλαμβάνω",
+   "m": "παρά (L10, beside, alongside) + λαμβάνω (L5, I take, receive): *take* someone *alongside* you, *receive* what is handed over (1 Cor 15:3, ὃ καὶ παρέλαβον)",
+   "p": "verb",
+   "ph": "pah-rah-lahm-BAH-noh",
+   "vf": [
+    {
+     "a": [
+      "I receive",
+      "I take along"
+     ],
+     "e": "I receive",
+     "g": "παραλαμβάνω",
+     "l": 2,
+     "ph": "pah-rah-lahm-BAH-noh",
+     "pn": "1s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "you receive",
+      "you take along"
+     ],
+     "e": "you receive",
+     "g": "παραλαμβάνεις",
+     "l": 2,
+     "ph": "pah-rah-lahm-BAH-nays",
+     "pn": "2s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "he receives",
+      "she receives",
+      "it receives",
+      "he takes along",
+      "she takes along",
+      "it takes along"
+     ],
+     "e": "he/she/it receives",
+     "g": "παραλαμβάνει",
+     "l": 2,
+     "ph": "pah-rah-lahm-BAH-nay",
+     "pn": "3s",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "we receive",
+      "we take along"
+     ],
+     "e": "we receive",
+     "g": "παραλαμβάνομεν",
+     "l": 2,
+     "ph": "pah-rah-lahm-BAH-no-mehn",
+     "pn": "1p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "y'all receive",
+      "you all receive",
+      "y'all take along",
+      "you all take along"
+     ],
+     "e": "y'all receive",
+     "g": "παραλαμβάνετε",
+     "l": 2,
+     "ph": "pah-rah-lahm-BAH-neh-teh",
+     "pn": "2p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "they receive",
+      "they take along"
+     ],
+     "e": "they receive",
+     "g": "παραλαμβάνουσιν",
+     "l": 2,
+     "ph": "pah-rah-lahm-BAH-noo-seen",
+     "pn": "3p",
+     "t": "pa"
+    },
+    {
+     "a": [
+      "I am being received",
+      "I am received",
+      "I receive for myself",
+      "I receive myself",
+      "I am being taken along",
+      "I am taken along",
+      "I take along for myself",
+      "I take along myself"
+     ],
+     "e": "I am being received / I receive for myself",
+     "g": "παραλαμβάνομαι",
+     "l": 9,
+     "ph": "pah-rah-lahm-BAH-no-mai",
+     "pn": "1s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "you are being received",
+      "you are received",
+      "you receive for yourself",
+      "you receive yourself",
+      "you are being taken along",
+      "you are taken along",
+      "you take along for yourself",
+      "you take along yourself"
+     ],
+     "e": "you are being received / you receive for yourself",
+     "g": "παραλαμβάνῃ",
+     "l": 9,
+     "ph": "pah-rah-lahm-BAH-nay",
+     "pn": "2s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "he is being received",
+      "she is being received",
+      "it is being received",
+      "he is received",
+      "she is received",
+      "it is received",
+      "he receives for himself",
+      "she receives for herself",
+      "it receives for itself",
+      "he receives himself",
+      "she receives herself",
+      "it receives itself",
+      "he is being taken along",
+      "she is being taken along",
+      "it is being taken along",
+      "he is taken along",
+      "she is taken along",
+      "it is taken along",
+      "he takes along for himself",
+      "she takes along for herself",
+      "it takes along for itself",
+      "he takes along himself",
+      "she takes along herself",
+      "it takes along itself"
+     ],
+     "e": "he/she/it is being received / he/she/it receives for himself/herself/itself",
+     "g": "παραλαμβάνεται",
+     "l": 9,
+     "ph": "pah-rah-lahm-BAH-neh-tai",
+     "pn": "3s",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "we are being received",
+      "we are received",
+      "we receive for ourselves",
+      "we receive ourselves",
+      "we are being taken along",
+      "we are taken along",
+      "we take along for ourselves",
+      "we take along ourselves"
+     ],
+     "e": "we are being received / we receive for ourselves",
+     "g": "παραλαμβανόμεθα",
+     "l": 9,
+     "ph": "pah-rah-lahm-bah-NO-meh-thah",
+     "pn": "1p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "y'all are being received",
+      "you all are being received",
+      "y'all are received",
+      "you all are received",
+      "y'all receive for yourselves",
+      "you all receive for yourselves",
+      "y'all receive yourselves",
+      "you all receive yourselves",
+      "y'all are being taken along",
+      "you all are being taken along",
+      "y'all are taken along",
+      "you all are taken along",
+      "y'all take along for yourselves",
+      "you all take along for yourselves",
+      "y'all take along yourselves",
+      "you all take along yourselves"
+     ],
+     "e": "y'all are being received / y'all receive for yourselves",
+     "g": "παραλαμβάνεσθε",
+     "l": 9,
+     "ph": "pah-rah-lahm-BAH-neh-stheh",
+     "pn": "2p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "they are being received",
+      "they are received",
+      "they receive for themselves",
+      "they receive themselves",
+      "they are being taken along",
+      "they are taken along",
+      "they take along for themselves",
+      "they take along themselves"
+     ],
+     "e": "they are being received / they receive for themselves",
+     "g": "παραλαμβάνονται",
+     "l": 9,
+     "ph": "pah-rah-lahm-BAH-non-tai",
+     "pn": "3p",
+     "t": "pmp"
+    },
+    {
+     "a": [
+      "I was receiving",
+      "I received",
+      "I used to receive",
+      "I was taking along",
+      "I took along",
+      "I used to take along",
+      "they were receiving",
+      "they received",
+      "they used to receive",
+      "they were taking along",
+      "they took along",
+      "they used to take along"
+     ],
+     "e": "I was receiving / they were receiving",
+     "g": "παρελάμβανον",
+     "l": 10,
+     "ph": "pah-reh-LAHM-bah-non",
+     "pn": "1s/3p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "you were receiving",
+      "you received",
+      "you used to receive",
+      "you were taking along",
+      "you took along",
+      "you used to take along"
+     ],
+     "e": "you were receiving",
+     "g": "παρελάμβανες",
+     "l": 10,
+     "ph": "pah-reh-LAHM-bah-nehs",
+     "pn": "2s",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "he was receiving",
+      "she was receiving",
+      "it was receiving",
+      "he received",
+      "she received",
+      "it received",
+      "he used to receive",
+      "she used to receive",
+      "it used to receive",
+      "he was taking along",
+      "she was taking along",
+      "it was taking along",
+      "he took along",
+      "she took along",
+      "it took along",
+      "he used to take along",
+      "she used to take along",
+      "it used to take along"
+     ],
+     "e": "he/she/it was receiving",
+     "g": "παρελάμβανεν",
+     "l": 10,
+     "ph": "pah-reh-LAHM-bah-nehn",
+     "pn": "3s",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "we were receiving",
+      "we received",
+      "we used to receive",
+      "we were taking along",
+      "we took along",
+      "we used to take along"
+     ],
+     "e": "we were receiving",
+     "g": "παρελαμβάνομεν",
+     "l": 10,
+     "ph": "pah-reh-lahm-BAH-no-mehn",
+     "pn": "1p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "y'all were receiving",
+      "you all were receiving",
+      "y'all received",
+      "you all received",
+      "y'all used to receive",
+      "you all used to receive",
+      "y'all were taking along",
+      "you all were taking along",
+      "y'all took along",
+      "you all took along",
+      "y'all used to take along",
+      "you all used to take along"
+     ],
+     "e": "y'all were receiving",
+     "g": "παρελαμβάνετε",
+     "l": 10,
+     "ph": "pah-reh-lahm-BAH-neh-teh",
+     "pn": "2p",
+     "t": "ia"
+    },
+    {
+     "a": [
+      "I was being received",
+      "I was received",
+      "I was receiving for myself",
+      "I received for myself",
+      "I was being taken along",
+      "I was taken along",
+      "I was taking along for myself",
+      "I took along for myself"
+     ],
+     "e": "I was being received / I was receiving for myself",
+     "g": "παρελαμβανόμην",
+     "l": 11,
+     "ph": "pah-reh-lahm-bah-NO-mayn",
+     "pn": "1s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "you were being received",
+      "you were received",
+      "you were receiving for yourself",
+      "you received for yourself",
+      "you were being taken along",
+      "you were taken along",
+      "you were taking along for yourself",
+      "you took along for yourself"
+     ],
+     "e": "you were being received / you were receiving for yourself",
+     "g": "παρελαμβάνου",
+     "l": 11,
+     "ph": "pah-reh-lahm-BAH-noo",
+     "pn": "2s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "he was being received",
+      "she was being received",
+      "it was being received",
+      "he was received",
+      "she was received",
+      "it was received",
+      "he was receiving for himself",
+      "she was receiving for herself",
+      "it was receiving for itself",
+      "he received for himself",
+      "she received for herself",
+      "it received for itself",
+      "he was being taken along",
+      "she was being taken along",
+      "it was being taken along",
+      "he was taken along",
+      "she was taken along",
+      "it was taken along",
+      "he was taking along for himself",
+      "she was taking along for herself",
+      "it was taking along for itself",
+      "he took along for himself",
+      "she took along for herself",
+      "it took along for itself"
+     ],
+     "e": "he/she/it was being received / he/she/it was receiving for himself/herself/itself",
+     "g": "παρελαμβάνετο",
+     "l": 11,
+     "ph": "pah-reh-lahm-BAH-neh-to",
+     "pn": "3s",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "we were being received",
+      "we were received",
+      "we were receiving for ourselves",
+      "we received for ourselves",
+      "we were being taken along",
+      "we were taken along",
+      "we were taking along for ourselves",
+      "we took along for ourselves"
+     ],
+     "e": "we were being received / we were receiving for ourselves",
+     "g": "παρελαμβανόμεθα",
+     "l": 11,
+     "ph": "pah-reh-lahm-bah-NO-meh-thah",
+     "pn": "1p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "y'all were being received",
+      "you all were being received",
+      "y'all were received",
+      "you all were received",
+      "y'all were receiving for yourselves",
+      "you all were receiving for yourselves",
+      "y'all received for yourselves",
+      "you all received for yourselves",
+      "y'all were being taken along",
+      "you all were being taken along",
+      "y'all were taken along",
+      "you all were taken along",
+      "y'all were taking along for yourselves",
+      "you all were taking along for yourselves",
+      "y'all took along for yourselves",
+      "you all took along for yourselves"
+     ],
+     "e": "y'all were being received / y'all were receiving for yourselves",
+     "g": "παρελαμβάνεσθε",
+     "l": 11,
+     "ph": "pah-reh-lahm-BAH-neh-stheh",
+     "pn": "2p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "they were being received",
+      "they were received",
+      "they were receiving for themselves",
+      "they received for themselves",
+      "they were being taken along",
+      "they were taken along",
+      "they were taking along for themselves",
+      "they took along for themselves"
+     ],
+     "e": "they were being received / they were receiving for themselves",
+     "g": "παρελαμβάνοντο",
+     "l": 11,
+     "ph": "pah-reh-lahm-BAH-non-to",
+     "pn": "3p",
+     "t": "imp"
+    },
+    {
+     "a": [
+      "I will receive",
+      "I will take along"
+     ],
+     "e": "I will receive",
+     "g": "παραλήμψομαι",
+     "l": 12,
+     "ph": "pah-rah-LAYM-pso-mai",
+     "pn": "1s",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "you will receive",
+      "you will take along"
+     ],
+     "e": "you will receive",
+     "g": "παραλήμψῃ",
+     "l": 12,
+     "ph": "pah-rah-LAYM-psay",
+     "pn": "2s",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "he will receive",
+      "she will receive",
+      "it will receive",
+      "he will take along",
+      "she will take along",
+      "it will take along"
+     ],
+     "e": "he/she/it will receive",
+     "g": "παραλήμψεται",
+     "l": 12,
+     "ph": "pah-rah-LAYM-pseh-tai",
+     "pn": "3s",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "we will receive",
+      "we will take along"
+     ],
+     "e": "we will receive",
+     "g": "παραλημψόμεθα",
+     "l": 12,
+     "ph": "pah-rah-laym-PSO-meh-thah",
+     "pn": "1p",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "y'all will receive",
+      "you all will receive",
+      "y'all will take along",
+      "you all will take along"
+     ],
+     "e": "y'all will receive",
+     "g": "παραλήμψεσθε",
+     "l": 12,
+     "ph": "pah-rah-LAYM-pseh-stheh",
+     "pn": "2p",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "they will receive",
+      "they will take along"
+     ],
+     "e": "they will receive",
+     "g": "παραλήμψονται",
+     "l": 12,
+     "ph": "pah-rah-LAYM-pson-tai",
+     "pn": "3p",
+     "t": "fm",
+     "tl": "future middle"
+    },
+    {
+     "a": [
+      "I received",
+      "I took along",
+      "they received",
+      "they took along"
+     ],
+     "e": "I received / they received",
+     "g": "παρέλαβον",
+     "l": 14,
+     "ph": "pah-REH-lah-bon",
+     "pn": "1s/3p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "you received",
+      "you took along"
+     ],
+     "e": "you received",
+     "g": "παρέλαβες",
+     "l": 14,
+     "ph": "pah-REH-lah-behs",
+     "pn": "2s",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "he received",
+      "she received",
+      "it received",
+      "he took along",
+      "she took along",
+      "it took along"
+     ],
+     "e": "he/she/it received",
+     "g": "παρέλαβεν",
+     "l": 14,
+     "ph": "pah-REH-lah-behn",
+     "pn": "3s",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "we received",
+      "we took along"
+     ],
+     "e": "we received",
+     "g": "παρελάβομεν",
+     "l": 14,
+     "ph": "pah-reh-LAH-bo-mehn",
+     "pn": "1p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "y'all received",
+      "you all received",
+      "y'all took along",
+      "you all took along"
+     ],
+     "e": "y'all received",
+     "g": "παρελάβετε",
+     "l": 14,
+     "ph": "pah-reh-LAH-beh-teh",
+     "pn": "2p",
+     "t": "aa",
+     "tl": "aorist active"
+    },
+    {
+     "a": [
+      "I will be received",
+      "I will be taken along"
+     ],
+     "e": "I will be received",
+     "g": "παραλημφθήσομαι",
+     "l": 16,
+     "ph": "pah-rah-laym-FTHAY-so-mai",
+     "pn": "1s",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "you will be received",
+      "you will be taken along"
+     ],
+     "e": "you will be received",
+     "g": "παραλημφθήσῃ",
+     "l": 16,
+     "ph": "pah-rah-laym-FTHAY-say",
+     "pn": "2s",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "he will be received",
+      "she will be received",
+      "it will be received",
+      "he will be taken along",
+      "she will be taken along",
+      "it will be taken along"
+     ],
+     "e": "he/she/it will be received",
+     "g": "παραλημφθήσεται",
+     "l": 16,
+     "ph": "pah-rah-laym-FTHAY-seh-tai",
+     "pn": "3s",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "we will be received",
+      "we will be taken along"
+     ],
+     "e": "we will be received",
+     "g": "παραλημφθησόμεθα",
+     "l": 16,
+     "ph": "pah-rah-laym-fthay-SO-meh-thah",
+     "pn": "1p",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "y'all will be received",
+      "you all will be received",
+      "y'all will be taken along",
+      "you all will be taken along"
+     ],
+     "e": "y'all will be received",
+     "g": "παραλημφθήσεσθε",
+     "l": 16,
+     "ph": "pah-rah-laym-FTHAY-seh-stheh",
+     "pn": "2p",
+     "t": "fp",
+     "tl": "future passive"
+    },
+    {
+     "a": [
+      "they will be received",
+      "they will be taken along"
+     ],
+     "e": "they will be received",
+     "g": "παραλημφθήσονται",
+     "l": 16,
+     "ph": "pah-rah-laym-FTHAY-son-tai",
+     "pn": "3p",
+     "t": "fp",
+     "tl": "future passive"
+    }
+   ]
+  },
+  {
+   "c": "",
+   "d": 3,
+   "e": "father (→ paternal)",
+   "f": {
+    "acc": "τὸν πατέρα",
+    "dat": "τῷ πατρί",
+    "gen": "τοῦ πατρός"
+   },
+   "fp": {
+    "acc": "ton pah-TEH-rah",
+    "dat": "toh pah-TREE",
+    "gen": "too pah-TROS"
+   },
+   "g": "πατήρ, πατρός, ὁ",
+   "gen": "m",
+   "id": "19:πατήρ",
+   "m": "\"paternal,\" \"patriarch\" — of a *father*; the same pattern as μήτηρ (L19) and ἀνήρ (L17): the ε drops out in the genitive, πατήρ → πατρός",
+   "nf": [
+    {
+     "a": [
+      "the father"
+     ],
+     "ab": [
+      "father"
+     ],
+     "b": "πατήρ",
+     "cn": "ns",
+     "e": "the father",
+     "g": "ὁ πατήρ",
+     "l": 17,
+     "ph": "ho pah-TAYR"
+    },
+    {
+     "a": [
+      "of the father"
+     ],
+     "ab": [
+      "father"
+     ],
+     "b": "πατρός",
+     "cn": "gs",
+     "e": "of the father",
+     "g": "τοῦ πατρός",
+     "l": 17,
+     "ph": "too pah-TROS"
+    },
+    {
+     "a": [
+      "to the father",
+      "for the father",
+      "in the father",
+      "by the father",
+      "with the father"
+     ],
+     "ab": [
+      "father"
+     ],
+     "b": "πατρί",
+     "cn": "ds",
+     "e": "to/for the father",
+     "g": "τῷ πατρί",
+     "l": 17,
+     "ph": "toh pah-TREE"
+    },
+    {
+     "a": [
+      "the father"
+     ],
+     "ab": [
+      "father"
+     ],
+     "b": "πατέρα",
+     "cn": "as",
+     "e": "the father",
+     "g": "τὸν πατέρα",
+     "l": 17,
+     "ph": "ton pah-TEH-rah"
+    },
+    {
+     "a": [
+      "the fathers"
+     ],
+     "ab": [
+      "fathers"
+     ],
+     "b": "πατέρες",
+     "cn": "np",
+     "e": "the fathers",
+     "g": "οἱ πατέρες",
+     "l": 17,
+     "ph": "hoy pah-TEH-rehs"
+    },
+    {
+     "a": [
+      "of the fathers"
+     ],
+     "ab": [
+      "fathers"
+     ],
+     "b": "πατέρων",
+     "cn": "gp",
+     "e": "of the fathers",
+     "g": "τῶν πατέρων",
+     "l": 17,
+     "ph": "tohn pah-TEH-rohn"
+    },
+    {
+     "a": [
+      "to the fathers",
+      "for the fathers",
+      "in the fathers",
+      "by the fathers",
+      "with the fathers"
+     ],
+     "ab": [
+      "fathers"
+     ],
+     "b": "πατράσιν",
+     "cn": "dp",
+     "e": "to/for the fathers",
+     "g": "τοῖς πατράσιν",
+     "l": 17,
+     "ph": "toys pah-TRAH-seen"
+    },
+    {
+     "a": [
+      "the fathers"
+     ],
+     "ab": [
+      "fathers"
+     ],
+     "b": "πατέρας",
+     "cn": "ap",
+     "e": "the fathers",
+     "g": "τοὺς πατέρας",
+     "l": 17,
+     "ph": "toos pah-TEH-rahs"
+    }
+   ],
+   "p": "noun",
+   "ph": "pah-TAYR, pah-TROS, ho"
+  },
+  {
+   "c": "",
+   "d": 3,
+   "e": "foot (→ podiatry)",
+   "f": {
+    "acc": "τὸν πόδα",
+    "dat": "τῷ ποδί",
+    "gen": "τοῦ ποδός"
+   },
+   "fp": {
+    "acc": "ton PO-dah",
+    "dat": "toh po-DEE",
+    "gen": "too po-DOS"
+   },
+   "g": "πούς, ποδός, ὁ",
+   "gen": "m",
+   "id": "19:πούς",
+   "m": "\"podiatry\" — care of the *feet*; \"tripod\" — three *feet*; the stem ποδ- shows in the genitive ποδός",
+   "nf": [
+    {
+     "a": [
+      "the foot"
+     ],
+     "ab": [
+      "foot"
+     ],
+     "b": "πούς",
+     "cn": "ns",
+     "e": "the foot",
+     "g": "ὁ πούς",
+     "l": 17,
+     "ph": "ho poos"
+    },
+    {
+     "a": [
+      "of the foot"
+     ],
+     "ab": [
+      "foot"
+     ],
+     "b": "ποδός",
+     "cn": "gs",
+     "e": "of the foot",
+     "g": "τοῦ ποδός",
+     "l": 17,
+     "ph": "too po-DOS"
+    },
+    {
+     "a": [
+      "to the foot",
+      "for the foot",
+      "in the foot",
+      "by the foot",
+      "with the foot"
+     ],
+     "ab": [
+      "foot"
+     ],
+     "b": "ποδί",
+     "cn": "ds",
+     "e": "to/for the foot",
+     "g": "τῷ ποδί",
+     "l": 17,
+     "ph": "toh po-DEE"
+    },
+    {
+     "a": [
+      "the foot"
+     ],
+     "ab": [
+      "foot"
+     ],
+     "b": "πόδα",
+     "cn": "as",
+     "e": "the foot",
+     "g": "τὸν πόδα",
+     "l": 17,
+     "ph": "ton PO-dah"
+    },
+    {
+     "a": [
+      "the feet"
+     ],
+     "ab": [
+      "feet"
+     ],
+     "b": "πόδες",
+     "cn": "np",
+     "e": "the feet",
+     "g": "οἱ πόδες",
+     "l": 17,
+     "ph": "hoy PO-dehs"
+    },
+    {
+     "a": [
+      "of the feet"
+     ],
+     "ab": [
+      "feet"
+     ],
+     "b": "ποδῶν",
+     "cn": "gp",
+     "e": "of the feet",
+     "g": "τῶν ποδῶν",
+     "l": 17,
+     "ph": "tohn po-DOHN"
+    },
+    {
+     "a": [
+      "to the feet",
+      "for the feet",
+      "in the feet",
+      "by the feet",
+      "with the feet"
+     ],
+     "ab": [
+      "feet"
+     ],
+     "b": "ποσίν",
+     "cn": "dp",
+     "e": "to/for the feet",
+     "g": "τοῖς ποσίν",
+     "l": 17,
+     "ph": "toys po-SEEN"
+    },
+    {
+     "a": [
+      "the feet"
+     ],
+     "ab": [
+      "feet"
+     ],
+     "b": "πόδας",
+     "cn": "ap",
+     "e": "the feet",
+     "g": "τοὺς πόδας",
+     "l": 17,
+     "ph": "toos PO-dahs"
+    }
+   ],
+   "p": "noun",
+   "ph": "poos, po-DOS, ho"
+  },
+  {
+   "c": "",
+   "d": 2,
+   "e": "Sabbath",
+   "f": {
+    "acc": "τὸ σάββατον",
+    "dat": "τῷ σαββάτῳ",
+    "gen": "τοῦ σαββάτου"
+   },
+   "fp": {
+    "acc": "to SAHB-bah-ton",
+    "dat": "toh sahb-BAH-toh",
+    "gen": "too sahb-BAH-too"
+   },
+   "g": "σάββατον, τό",
+   "gen": "n",
+   "id": "19:σάββατον",
+   "m": "the English word comes straight from it (Hebrew shabbat, \"rest\"); 2nd declension like ἔργον (L4), but the dative plural is the 3rd-declension-style σάββασιν",
+   "nf": [
+    {
+     "a": [
+      "the Sabbath"
+     ],
+     "ab": [
+      "Sabbath"
+     ],
+     "b": "σάββατον",
+     "cn": "ns/as",
+     "e": "the Sabbath",
+     "g": "τὸ σάββατον",
+     "l": 4,
+     "ph": "to SAHB-bah-ton"
+    },
+    {
+     "a": [
+      "of the Sabbath"
+     ],
+     "ab": [
+      "Sabbath"
+     ],
+     "b": "σαββάτου",
+     "cn": "gs",
+     "e": "of the Sabbath",
+     "g": "τοῦ σαββάτου",
+     "l": 4,
+     "ph": "too sahb-BAH-too"
+    },
+    {
+     "a": [
+      "to the Sabbath",
+      "for the Sabbath",
+      "in the Sabbath",
+      "by the Sabbath",
+      "with the Sabbath"
+     ],
+     "ab": [
+      "Sabbath"
+     ],
+     "b": "σαββάτῳ",
+     "cn": "ds",
+     "e": "to/for the Sabbath",
+     "g": "τῷ σαββάτῳ",
+     "l": 4,
+     "ph": "toh sahb-BAH-toh"
+    },
+    {
+     "a": [
+      "the Sabbaths"
+     ],
+     "ab": [
+      "Sabbaths"
+     ],
+     "b": "σάββατα",
+     "cn": "np/ap",
+     "e": "the Sabbaths",
+     "g": "τὰ σάββατα",
+     "l": 4,
+     "ph": "tah SAHB-bah-tah"
+    },
+    {
+     "a": [
+      "of the Sabbaths"
+     ],
+     "ab": [
+      "Sabbaths"
+     ],
+     "b": "σαββάτων",
+     "cn": "gp",
+     "e": "of the Sabbaths",
+     "g": "τῶν σαββάτων",
+     "l": 4,
+     "ph": "tohn sahb-BAH-tohn"
+    },
+    {
+     "a": [
+      "to the Sabbaths",
+      "for the Sabbaths",
+      "in the Sabbaths",
+      "by the Sabbaths",
+      "with the Sabbaths"
+     ],
+     "ab": [
+      "Sabbaths"
+     ],
+     "b": "σάββασιν",
+     "cn": "dp",
+     "e": "to/for the Sabbaths",
+     "g": "τοῖς σάββασιν",
+     "l": 4,
+     "ph": "toys SAHB-bah-seen"
+    }
+   ],
+   "p": "noun",
+   "ph": "SAHB-bah-ton, to"
+  },
+  {
+   "c": "",
+   "d": 1,
+   "e": "synagogue, gathering",
+   "f": {
+    "acc": "τὴν συναγωγήν",
+    "dat": "τῇ συναγωγῇ",
+    "gen": "τῆς συναγωγῆς"
+   },
+   "fp": {
+    "acc": "tayn sü-nah-goh-GAYN",
+    "dat": "tay sü-nah-goh-GAY",
+    "gen": "tays sü-nah-goh-GAYS"
+   },
+   "g": "συναγωγή, ἡ",
+   "gen": "f",
+   "id": "19:συναγωγή",
+   "m": "σύν (L9, with) + ἄγω (L10, I lead): the place where people are *led together* = a *gathering*, a *synagogue*; συνάγω (L10) is \"I gather together\"",
+   "nf": [
+    {
+     "a": [
+      "the synagogue",
+      "the gathering"
+     ],
+     "ab": [
+      "synagogue",
+      "gathering"
+     ],
+     "b": "συναγωγή",
+     "cn": "ns",
+     "e": "the synagogue",
+     "g": "ἡ συναγωγή",
+     "l": 3,
+     "ph": "hay sü-nah-goh-GAY"
+    },
+    {
+     "a": [
+      "of the synagogue",
+      "of the gathering"
+     ],
+     "ab": [
+      "synagogue",
+      "gathering"
+     ],
+     "b": "συναγωγῆς",
+     "cn": "gs",
+     "e": "of the synagogue",
+     "g": "τῆς συναγωγῆς",
+     "l": 3,
+     "ph": "tays sü-nah-goh-GAYS"
+    },
+    {
+     "a": [
+      "to the synagogue",
+      "for the synagogue",
+      "in the synagogue",
+      "by the synagogue",
+      "with the synagogue",
+      "to the gathering",
+      "for the gathering",
+      "in the gathering",
+      "by the gathering",
+      "with the gathering"
+     ],
+     "ab": [
+      "synagogue",
+      "gathering"
+     ],
+     "b": "συναγωγῇ",
+     "cn": "ds",
+     "e": "to/for the synagogue",
+     "g": "τῇ συναγωγῇ",
+     "l": 3,
+     "ph": "tay sü-nah-goh-GAY"
+    },
+    {
+     "a": [
+      "the synagogue",
+      "the gathering"
+     ],
+     "ab": [
+      "synagogue",
+      "gathering"
+     ],
+     "b": "συναγωγήν",
+     "cn": "as",
+     "e": "the synagogue",
+     "g": "τὴν συναγωγήν",
+     "l": 3,
+     "ph": "tayn sü-nah-goh-GAYN"
+    },
+    {
+     "a": [
+      "the synagogues",
+      "the gatherings"
+     ],
+     "ab": [
+      "synagogues",
+      "gatherings"
+     ],
+     "b": "συναγωγαί",
+     "cn": "np",
+     "e": "the synagogues",
+     "g": "αἱ συναγωγαί",
+     "l": 3,
+     "ph": "hai sü-nah-goh-GAI"
+    },
+    {
+     "a": [
+      "of the synagogues",
+      "of the gatherings"
+     ],
+     "ab": [
+      "synagogues",
+      "gatherings"
+     ],
+     "b": "συναγωγῶν",
+     "cn": "gp",
+     "e": "of the synagogues",
+     "g": "τῶν συναγωγῶν",
+     "l": 3,
+     "ph": "tohn sü-nah-goh-GOHN"
+    },
+    {
+     "a": [
+      "to the synagogues",
+      "for the synagogues",
+      "in the synagogues",
+      "by the synagogues",
+      "with the synagogues",
+      "to the gatherings",
+      "for the gatherings",
+      "in the gatherings",
+      "by the gatherings",
+      "with the gatherings"
+     ],
+     "ab": [
+      "synagogues",
+      "gatherings"
+     ],
+     "b": "συναγωγαῖς",
+     "cn": "dp",
+     "e": "to/for the synagogues",
+     "g": "ταῖς συναγωγαῖς",
+     "l": 3,
+     "ph": "tais sü-nah-goh-GAIS"
+    },
+    {
+     "a": [
+      "the synagogues",
+      "the gatherings"
+     ],
+     "ab": [
+      "synagogues",
+      "gatherings"
+     ],
+     "b": "συναγωγάς",
+     "cn": "ap",
+     "e": "the synagogues",
+     "g": "τὰς συναγωγάς",
+     "l": 3,
+     "ph": "tahs sü-nah-goh-GAHS"
+    }
+   ],
+   "p": "noun",
+   "ph": "sü-nah-goh-GAY, hay"
+  },
+  {
+   "c": "",
+   "d": 3,
+   "e": "hand (→ chiropractic)",
+   "f": {
+    "acc": "τὴν χεῖρα",
+    "dat": "τῇ χειρί",
+    "gen": "τῆς χειρός"
+   },
+   "fp": {
+    "acc": "tayn KHAY-rah",
+    "dat": "tay khay-REE",
+    "gen": "tays khay-ROS"
+   },
+   "g": "χείρ, χειρός, ἡ",
+   "gen": "f",
+   "id": "19:χείρ",
+   "m": "\"chiropractic\" — healing done by *hand*; \"surgeon\" also comes from χείρ (χειρουργός, hand-worker); the stem χειρ- keeps its ει in the genitive χειρός",
+   "nf": [
+    {
+     "a": [
+      "the hand"
+     ],
+     "ab": [
+      "hand"
+     ],
+     "b": "χείρ",
+     "cn": "ns",
+     "e": "the hand",
+     "g": "ἡ χείρ",
+     "l": 17,
+     "ph": "hay khayr"
+    },
+    {
+     "a": [
+      "of the hand"
+     ],
+     "ab": [
+      "hand"
+     ],
+     "b": "χειρός",
+     "cn": "gs",
+     "e": "of the hand",
+     "g": "τῆς χειρός",
+     "l": 17,
+     "ph": "tays khay-ROS"
+    },
+    {
+     "a": [
+      "to the hand",
+      "for the hand",
+      "in the hand",
+      "by the hand",
+      "with the hand"
+     ],
+     "ab": [
+      "hand"
+     ],
+     "b": "χειρί",
+     "cn": "ds",
+     "e": "to/for the hand",
+     "g": "τῇ χειρί",
+     "l": 17,
+     "ph": "tay khay-REE"
+    },
+    {
+     "a": [
+      "the hand"
+     ],
+     "ab": [
+      "hand"
+     ],
+     "b": "χεῖρα",
+     "cn": "as",
+     "e": "the hand",
+     "g": "τὴν χεῖρα",
+     "l": 17,
+     "ph": "tayn KHAY-rah"
+    },
+    {
+     "a": [
+      "the hands"
+     ],
+     "ab": [
+      "hands"
+     ],
+     "b": "χεῖρες",
+     "cn": "np",
+     "e": "the hands",
+     "g": "αἱ χεῖρες",
+     "l": 17,
+     "ph": "hai KHAY-rehs"
+    },
+    {
+     "a": [
+      "of the hands"
+     ],
+     "ab": [
+      "hands"
+     ],
+     "b": "χειρῶν",
+     "cn": "gp",
+     "e": "of the hands",
+     "g": "τῶν χειρῶν",
+     "l": 17,
+     "ph": "tohn khay-ROHN"
+    },
+    {
+     "a": [
+      "to the hands",
+      "for the hands",
+      "in the hands",
+      "by the hands",
+      "with the hands"
+     ],
+     "ab": [
+      "hands"
+     ],
+     "b": "χερσίν",
+     "cn": "dp",
+     "e": "to/for the hands",
+     "g": "ταῖς χερσίν",
+     "l": 17,
+     "ph": "tais khehr-SEEN"
+    },
+    {
+     "a": [
+      "the hands"
+     ],
+     "ab": [
+      "hands"
+     ],
+     "b": "χεῖρας",
+     "cn": "ap",
+     "e": "the hands",
+     "g": "τὰς χεῖρας",
+     "l": 17,
+     "ph": "tahs KHAY-rahs"
+    }
+   ],
+   "p": "noun",
+   "ph": "khayr, khay-ROS, hay"
+  }
+ ]
+}
