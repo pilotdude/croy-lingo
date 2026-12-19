@@ -1533,62 +1533,161 @@ const LOCALDB = (function(){
 // "Sign in with Google" links that account, so nothing is lost; if the Google account already exists,
 // the two are merged per word (higher ladder step wins, as Import does) and the page reloads into the account.
 // Popups, not redirects: redirects break when the site (github.io) and the sign-in domain (firebaseapp.com) differ.
+// Fast start (v38): every document this person reads or writes is also kept in localStorage ("croyfire:<uid>:<name>",
+// with pending=true until the server has it). When a copy exists, the page starts from it at once and Firebase signs in
+// in the background (a browser that discarded an idle tab reloads it, and sign-in plus the first server read could take
+// 10 s on a waking network). Until reconcile() has compared the copy with the server, nothing is written to the server.
 const FIREDB = (function(){
   const CFG = {"apiKey": "AIzaSyA9Z0fHcZWBxfdshfzdWAmcHN1Stq7qgsg", "authDomain": "croy-lingo.firebaseapp.com", "projectId": "croy-lingo", "storageBucket": "croy-lingo.firebasestorage.app", "messagingSenderId": "920678663168", "appId": "1:920678663168:web:67b3db28bf2519e7d044e5"};
   const B = "https://www.gstatic.com/firebasejs/10.12.2/";
   const LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
   const EMU = LOCAL && /[?&]emu=1/.test(location.search);   // tests use the Firebase emulators; a local copy never touches the real project
-  let A, F, auth, fs, me = null;
-  const ref = path => { const m = /^data\/users\/[^/]+\/([^/]+)$/.exec(path); if(!m) throw new Error("unknown path "+path); return F.doc(fs, "users", me.uid, "data", m[1]); };
+  const MP = "croyfire:", J = JSON.stringify;
+  const sortK = v => Array.isArray(v) ? v.map(sortK) : v && typeof v === "object" ? Object.keys(v).sort().reduce((o, k) => (o[k] = sortK(v[k]), o), {}) : v;
+  const C = v => J(v === undefined ? null : sortK(v));     // compare by content: the server may return keys in another order
+  let A, F, auth, fs, me = null, readyP = null, synced = false, base = null, baseSnap = null, recon = false;
+  const gen = {};                                         // write counter per document, so an old write cannot mark a newer copy as sent
+  const mget = k => { try{ const v = localStorage.getItem(MP + k); return v ? JSON.parse(v) : null; }catch(e){ return null; } };
+  const mset = (k, v) => { try{ localStorage.setItem(MP + k, J(v)); }catch(e){} };
+  const nameOf = path => { const m = /^data\/users\/[^/]+\/([^/]+)$/.exec(path); if(!m) throw new Error("unknown path "+path); return m[1]; };
+  const refN = n => F.doc(fs, "users", me.uid, "data", n);
+  const remember = u => mset("last", {uid: u.uid, anon: u.isAnonymous, name: u.displayName || u.email || ""});
+  function send(k, n, d, g){
+    const p = F.setDoc(refN(n), d);
+    p.then(() => { if(gen[k] === g){ const m = mget(k); if(m){ m.pending = false; mset(k, m); } } }, e => console.warn("save failed", e));
+    return Promise.race([p, new Promise(r => setTimeout(r, 1500))]);   // resolve once written on the device; the server catches up when online
+  }
   const db = {
     doc: path => ({
-      async get(){ const s = await F.getDoc(ref(path)); return {exists: s.exists(), data: () => s.data()}; },
-      set(d){                                             // resolve once written on the device; the server catches up when online
-        const p = F.setDoc(ref(path), d); p.catch(e => console.warn("save failed", e));
-        return Promise.race([p, new Promise(r => setTimeout(r, 1500))]);
+      async get(){
+        const n = nameOf(path), k = me.uid + ":" + n, m = mget(k);
+        if(!synced && m){
+          if(n === "progress" && !baseSnap) setTimeout(() => { baseSnap = JSON.parse(J(progress)); }, 0);   // progress as boot() sets it from this copy
+          return {exists: m.e, data: () => m.d};
+        }
+        await readyP;
+        const s = await F.getDoc(refN(n)), d = s.exists() ? s.data() : undefined, cur = mget(k);
+        if(!(cur && cur.pending)) mset(k, {e: s.exists(), d, pending: false});
+        return {exists: s.exists(), data: () => d};
+      },
+      set(d){
+        const n = nameOf(path), k = me.uid + ":" + n, g = gen[k] = (gen[k] || 0) + 1;
+        mset(k, {e: true, d: JSON.parse(J(d)), pending: true});
+        if(!synced) return Promise.resolve();             // kept on the device; reconcile() sends it
+        return send(k, n, d, g);
       }
     }),
     collection: name => LOCALDB.collection(name),         // lessons are static files next to the page
-    inbox: entry => F.addDoc(F.collection(fs, "inbox"), Object.assign({}, entry, {from: me.uid, at: new Date().toISOString()}))
+    inbox: async entry => { if(!A) await readyP; return F.addDoc(F.collection(fs, "inbox"), Object.assign({}, entry, {from: me.uid, at: new Date().toISOString()})); }
   };
   const account = {
     get anon(){ return !me || me.isAnonymous; },
     get name(){ return (me && (me.displayName || me.email)) || "your Google account"; },
     signIn: () => signIn(null),
-    async signOut(){ await A.signOut(auth); location.reload(); }
+    async signOut(){ if(!A) await readyP; await A.signOut(auth); try{ localStorage.removeItem(MP + "last"); }catch(e){} location.reload(); }
   };
   async function signIn(cred){
+    if(!A || me.stub) await readyP;                        // only waits when the page started from the device copy and Firebase is not up yet
     const provider = new A.GoogleAuthProvider(); provider.setCustomParameters({prompt: "select_account"});
     try{
-      if(me && me.isAnonymous){ me = (cred ? await A.linkWithCredential(me, cred) : await A.linkWithPopup(me, provider)).user; return; }
-      me = (cred ? await A.signInWithCredential(auth, cred) : await A.signInWithPopup(auth, provider)).user; location.reload();
+      if(me && me.isAnonymous){ me = (cred ? await A.linkWithCredential(me, cred) : await A.linkWithPopup(me, provider)).user; remember(me); return; }
+      me = (cred ? await A.signInWithCredential(auth, cred) : await A.signInWithPopup(auth, provider)).user; remember(me); location.reload();
     }catch(e){
       const code = e && e.code;
       if(code === "auth/popup-closed-by-user" || code === "auth/cancelled-popup-request") return;
       if(code !== "auth/credential-already-in-use" && code !== "auth/email-already-in-use") throw e;
       const c = A.GoogleAuthProvider.credentialFromError(e) || cred; if(!c) throw e;
       const here = JSON.parse(JSON.stringify(progress));    // what this device has under the anonymous account
-      me = (await A.signInWithCredential(auth, c)).user;
+      me = (await A.signInWithCredential(auth, c)).user; remember(me);
       const r = F.doc(fs, "users", me.uid, "data", "progress"), s = await F.getDoc(r), acc = s.exists() ? s.data() : null;
       const merged = {v: 1, w: acc ? mergeProgress(acc.w || {}, here.w || {}).w : (here.w || {}), prefs: Object.assign({}, here.prefs || {}, (acc && acc.prefs) || {})};
       await F.setDoc(r, JSON.parse(JSON.stringify(merged)));
       location.reload();
     }
   }
-  async function start(){
-    if(LOCAL && !EMU) throw new Error("local copy: Firebase off");
+  async function init(){
     const [app, a, f] = await Promise.all([import(B + "firebase-app.js"), import(B + "firebase-auth.js"), import(B + "firebase-firestore.js")]);
     A = a; F = f;
     const fa = app.initializeApp(CFG);
     auth = A.getAuth(fa);
     fs = EMU ? F.initializeFirestore(fa, {}) : F.initializeFirestore(fa, {localCache: F.persistentLocalCache({tabManager: F.persistentMultipleTabManager()})});
     if(EMU){
-      A.connectAuthEmulator(auth, "http://127.0.0.1:9099", {disableWarnings: true}); F.connectFirestoreEmulator(fs, "127.0.0.1", 8080);
+      A.connectAuthEmulator(auth, "http://127.0.0.1:9099", {disableWarnings: true}); F.connectFirestoreEmulator(fs, "127.0.0.1", 8085);
       window.__fire = { signInFake: (sub, email) => signIn(A.GoogleAuthProvider.credential(JSON.stringify({sub, email, email_verified: true}))), uid: () => me && me.uid, anon: () => account.anon,
-        read: p => F.getDoc(F.doc(fs, p)).then(() => "ok", e => e.code), add: (c, d) => F.addDoc(F.collection(fs, c), d).then(() => "ok", e => e.code) };
+        read: p => F.getDoc(F.doc(fs, p)).then(() => "ok", e => e.code), add: (c, d) => F.addDoc(F.collection(fs, c), d).then(() => "ok", e => e.code),
+        synced: () => synced };
     }
-    me = await new Promise(res => { const off = A.onAuthStateChanged(auth, u => { off(); res(u); }); });
-    if(!me) me = (await A.signInAnonymously(auth)).user;
+    let u = await new Promise(res => { const off = A.onAuthStateChanged(auth, x => { off(); res(x); }); });
+    if(!u) u = (await A.signInAnonymously(auth)).user;
+    A.onIdTokenChanged(auth, x => { if(x && me && !me.stub && x.uid === me.uid){ me = x; remember(x); } });
+    return u;
+  }
+  // One word or one setting: keep what changed here since the page opened, take what changed elsewhere, and when both
+  // changed (or the device copy never reached the server) keep the higher ladder step, as Import does.
+  function pickWord(id, L, Bs, S, pending){
+    if(C(L) === C(S)) return L;
+    if(C(L) === C(Bs) && !pending) return S;
+    if(C(S) === C(Bs)) return L;
+    if(!L) return S; if(!S) return L;
+    return mergeProgress({[id]: L}, {[id]: S}).w[id];
+  }
+  async function reconcile(){
+    if(recon || synced) return; recon = true;
+    try{
+      const s = await F.getDocFromServer(refN("progress")), sv = s.exists() ? (s.data() || {}) : {}, sw = sv.w || {}, sp = sv.prefs || {};
+      const pending = !!base.pending, bs = baseSnap || base.d || {}, bw = bs.w || {}, bp = bs.prefs || {};
+      if(applyLessons.init) progress.prefs.sel = Array.from(sel).sort((a, b) => a - b);
+      const w = progress.w, selBefore = C(progress.prefs.sel);
+      for(const id of new Set(Object.keys(w).concat(Object.keys(sw), Object.keys(bw)))){
+        const r = pickWord(id, w[id], bw[id], sw[id], pending);
+        if(r) w[id] = r; else delete w[id];
+      }
+      const p = progress.prefs;
+      for(const key of new Set(Object.keys(p).concat(Object.keys(sp)))){
+        if(C(p[key]) === C(bp[key]) && !pending && key in sp) p[key] = sp[key];
+      }
+      if(applyLessons.init && C(p.sel) !== selBefore){
+        const valid = new Set(lessons.filter(L => (L.words || []).length).map(L => L.n));
+        sel = new Set((p.sel || Array.from(valid)).filter(n => valid.has(n)));
+      }
+      // problem reports and notices seen: keep both sides
+      const rs = await F.getDocFromServer(refN("reports")), sr = rs.exists() ? ((rs.data() || {}).items || []) : [];
+      const rk = r => r.at + "|" + r.id + "|" + r.shown, have = new Set(reports.map(rk));
+      const items = reports.concat(sr.filter(r => !have.has(rk(r)))).sort((a, b) => a.at < b.at ? -1 : a.at > b.at ? 1 : 0);
+      reports = items;
+      if(items.length !== sr.length) await F.setDoc(refN("reports"), JSON.parse(J({v: 1, items})));
+      mset(me.uid + ":reports", items.length || rs.exists() ? {e: true, d: {v: 1, items}, pending: false} : {e: false, pending: false});
+      const ns = await F.getDocFromServer(refN("notices")), nm = mget(me.uid + ":notices");
+      const seenAll = Object.assign({}, ns.exists() ? ((ns.data() || {}).seen || {}) : {}, (nm && nm.d && nm.d.seen) || {}, noticeSeen);
+      noticeSeen = seenAll;
+      if(Object.keys(seenAll).length){
+        if(!ns.exists() || C((ns.data() || {}).seen || {}) !== C(seenAll)) await F.setDoc(refN("notices"), {v: 1, seen: seenAll});
+        mset(me.uid + ":notices", {e: true, d: {v: 1, seen: seenAll}, pending: false});
+      }else mset(me.uid + ":notices", {e: ns.exists(), d: ns.exists() ? ns.data() : undefined, pending: false});
+      synced = true;
+      if(C(progress) !== C(sv)) queueSave();   // send the merged progress (also clears pending)
+      else mset(me.uid + ":progress", {e: true, d: JSON.parse(J(progress)), pending: false});
+      if(screen === "home") render();
+    }catch(e){
+      console.warn("could not reach the server yet; progress is kept on this device", e);
+      setTimeout(reconcile, 20000);
+    }finally{ recon = false; }
+  }
+  async function start(){
+    if(LOCAL && !EMU) throw new Error("local copy: Firebase off");
+    readyP = init();
+    const last = mget("last");
+    base = last && last.uid ? mget(last.uid + ":progress") : null;
+    if(base && mget(last.uid + ":reports")){              // fast start from the device copy
+      me = {uid: last.uid, isAnonymous: last.anon, displayName: last.name, stub: true};
+      readyP.then(u => {
+        if(u.uid !== last.uid){ remember(u); location.reload(); return; }   // signed in as someone else elsewhere: start over
+        me = u; remember(u); reconcile();
+        addEventListener("online", () => { if(!synced) reconcile(); });
+      }, e => console.warn("Firebase unavailable; progress is kept on this device", e));
+    }else{
+      me = await readyP; remember(me); synced = true;
+    }
     return {user: {id: async () => me.uid, account}, db};
   }
   return {start};
