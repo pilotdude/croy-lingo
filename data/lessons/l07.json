@@ -597,7 +597,8 @@
      "l": 7,
      "ph": "ay-MEE",
      "pn": "1s",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sεἰ|eμί"
     },
     {
      "a": [
@@ -608,7 +609,8 @@
      "l": 7,
      "ph": "ay",
      "pn": "2s",
-     "t": "pa"
+     "t": "pa",
+     "vp": "eεἶ"
     },
     {
      "a": [
@@ -621,7 +623,8 @@
      "l": 7,
      "ph": "eh-STEEN",
      "pn": "3s",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sἐσ|eτίν"
     },
     {
      "a": [
@@ -632,7 +635,8 @@
      "l": 7,
      "ph": "eh-SMEHN",
      "pn": "1p",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sἐσ|eμέν"
     },
     {
      "a": [
@@ -644,7 +648,8 @@
      "l": 7,
      "ph": "eh-STEH",
      "pn": "2p",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sἐσ|eτέ"
     },
     {
      "a": [
@@ -655,7 +660,8 @@
      "l": 7,
      "ph": "ay-SEEN",
      "pn": "3p",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sεἰσ|eίν"
     },
     {
      "a": [
@@ -666,7 +672,8 @@
      "l": 10,
      "ph": "AY-mayn",
      "pn": "1s",
-     "t": "ia"
+     "t": "ia",
+     "vp": "sἤμη|eν"
     },
     {
      "a": [
@@ -677,7 +684,8 @@
      "l": 10,
      "ph": "ays",
      "pn": "2s",
-     "t": "ia"
+     "t": "ia",
+     "vp": "sἦ|eς"
     },
     {
      "a": [
@@ -690,7 +698,8 @@
      "l": 10,
      "ph": "ayn",
      "pn": "3s",
-     "t": "ia"
+     "t": "ia",
+     "vp": "sἦ|eν"
     },
     {
      "a": [
@@ -701,7 +710,8 @@
      "l": 10,
      "ph": "AY-mehn",
      "pn": "1p",
-     "t": "ia"
+     "t": "ia",
+     "vp": "sἦ|eμεν"
     },
     {
      "a": [
@@ -713,7 +723,8 @@
      "l": 10,
      "ph": "AY-teh",
      "pn": "2p",
-     "t": "ia"
+     "t": "ia",
+     "vp": "sἦ|eτε"
     },
     {
      "a": [
@@ -724,7 +735,8 @@
      "l": 10,
      "ph": "AY-sahn",
      "pn": "3p",
-     "t": "ia"
+     "t": "ia",
+     "vp": "sἦ|eσαν"
     },
     {
      "a": [
@@ -736,7 +748,8 @@
      "ph": "EH-so-mai",
      "pn": "1s",
      "t": "fm",
-     "tl": "future"
+     "tl": "future",
+     "vp": "sἔ|mσ|cο|eμαι"
     },
     {
      "a": [
@@ -748,7 +761,8 @@
      "ph": "EH-say",
      "pn": "2s",
      "t": "fm",
-     "tl": "future"
+     "tl": "future",
+     "vp": "sἔ|mσ|eῃ"
     },
     {
      "a": [
@@ -762,7 +776,8 @@
      "ph": "EH-stai",
      "pn": "3s",
      "t": "fm",
-     "tl": "future"
+     "tl": "future",
+     "vp": "sἔ|mσ|eται"
     },
     {
      "a": [
@@ -774,7 +789,8 @@
      "ph": "eh-SO-meh-thah",
      "pn": "1p",
      "t": "fm",
-     "tl": "future"
+     "tl": "future",
+     "vp": "sἐ|mσ|cό|eμεθα"
     },
     {
      "a": [
@@ -787,7 +803,8 @@
      "ph": "EH-seh-stheh",
      "pn": "2p",
      "t": "fm",
-     "tl": "future"
+     "tl": "future",
+     "vp": "sἔ|mσ|cε|eσθε"
     },
     {
      "a": [
@@ -799,7 +816,8 @@
      "ph": "EH-son-tai",
      "pn": "3p",
      "t": "fm",
-     "tl": "future"
+     "tl": "future",
+     "vp": "sἔ|mσ|cο|eνται"
     }
    ]
   },
@@ -822,7 +840,8 @@
      "l": 2,
      "ph": "eh-STHEE-oh",
      "pn": "1s",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sἐσθί|eω"
     },
     {
      "a": [
@@ -833,7 +852,8 @@
      "l": 2,
      "ph": "eh-STHEE-ays",
      "pn": "2s",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sἐσθί|eεις"
     },
     {
      "a": [
@@ -846,7 +866,8 @@
      "l": 2,
      "ph": "eh-STHEE-ay",
      "pn": "3s",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sἐσθί|eει"
     },
     {
      "a": [
@@ -857,7 +878,8 @@
      "l": 2,
      "ph": "eh-STHEE-o-mehn",
      "pn": "1p",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sἐσθί|cο|eμεν"
     },
     {
      "a": [
@@ -869,7 +891,8 @@
      "l": 2,
      "ph": "eh-STHEE-eh-teh",
      "pn": "2p",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sἐσθί|cε|eτε"
     },
     {
      "a": [
@@ -880,7 +903,8 @@
      "l": 2,
      "ph": "eh-STHEE-oo-seen",
      "pn": "3p",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sἐσθί|cου|eσιν"
     },
     {
      "a": [
@@ -894,7 +918,8 @@
      "l": 9,
      "ph": "eh-STHEE-o-mai",
      "pn": "1s",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sἐσθί|cο|eμαι"
     },
     {
      "a": [
@@ -908,7 +933,8 @@
      "l": 9,
      "ph": "eh-STHEE-ay",
      "pn": "2s",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sἐσθί|eῃ"
     },
     {
      "a": [
@@ -930,7 +956,8 @@
      "l": 9,
      "ph": "eh-STHEE-eh-tai",
      "pn": "3s",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sἐσθί|cε|eται"
     },
     {
      "a": [
@@ -944,7 +971,8 @@
      "l": 9,
      "ph": "eh-sthee-O-meh-thah",
      "pn": "1p",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sἐσθι|cό|eμεθα"
     },
     {
      "a": [
@@ -962,7 +990,8 @@
      "l": 9,
      "ph": "eh-STHEE-eh-stheh",
      "pn": "2p",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sἐσθί|cε|eσθε"
     },
     {
      "a": [
@@ -976,7 +1005,8 @@
      "l": 9,
      "ph": "eh-STHEE-on-tai",
      "pn": "3p",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sἐσθί|cο|eνται"
     },
     {
      "a": [
@@ -992,7 +1022,8 @@
      "l": 10,
      "ph": "AY-sthee-on",
      "pn": "1s/3p",
-     "t": "ia"
+     "t": "ia",
+     "vp": "aἤ|sσθι|cο|eν"
     },
     {
      "a": [
@@ -1005,7 +1036,8 @@
      "l": 10,
      "ph": "AY-sthee-ehs",
      "pn": "2s",
-     "t": "ia"
+     "t": "ia",
+     "vp": "aἤ|sσθι|cε|eς"
     },
     {
      "a": [
@@ -1024,7 +1056,8 @@
      "l": 10,
      "ph": "AY-sthee-ehn",
      "pn": "3s",
-     "t": "ia"
+     "t": "ia",
+     "vp": "aἤ|sσθι|cε|eν"
     },
     {
      "a": [
@@ -1037,7 +1070,8 @@
      "l": 10,
      "ph": "ay-STHEE-o-mehn",
      "pn": "1p",
-     "t": "ia"
+     "t": "ia",
+     "vp": "aἠ|sσθί|cο|eμεν"
     },
     {
      "a": [
@@ -1053,7 +1087,8 @@
      "l": 10,
      "ph": "ay-STHEE-eh-teh",
      "pn": "2p",
-     "t": "ia"
+     "t": "ia",
+     "vp": "aἠ|sσθί|cε|eτε"
     },
     {
      "a": [
@@ -1067,7 +1102,8 @@
      "l": 11,
      "ph": "ay-sthee-O-mayn",
      "pn": "1s",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἠ|sσθι|cό|eμην"
     },
     {
      "a": [
@@ -1081,7 +1117,8 @@
      "l": 11,
      "ph": "ay-STHEE-oo",
      "pn": "2s",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἠ|sσθί|cου"
     },
     {
      "a": [
@@ -1103,7 +1140,8 @@
      "l": 11,
      "ph": "ay-STHEE-eh-to",
      "pn": "3s",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἠ|sσθί|cε|eτο"
     },
     {
      "a": [
@@ -1117,7 +1155,8 @@
      "l": 11,
      "ph": "ay-sthee-O-meh-thah",
      "pn": "1p",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἠ|sσθι|cό|eμεθα"
     },
     {
      "a": [
@@ -1135,7 +1174,8 @@
      "l": 11,
      "ph": "ay-STHEE-eh-stheh",
      "pn": "2p",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἠ|sσθί|cε|eσθε"
     },
     {
      "a": [
@@ -1149,7 +1189,8 @@
      "l": 11,
      "ph": "ay-STHEE-on-to",
      "pn": "3p",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἠ|sσθί|cο|eντο"
     },
     {
      "a": [
@@ -1161,7 +1202,8 @@
      "ph": "FAH-go-mai",
      "pn": "1s",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sφάγ|cο|eμαι"
     },
     {
      "a": [
@@ -1173,7 +1215,8 @@
      "ph": "FAH-gay",
      "pn": "2s",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sφάγ|eῃ"
     },
     {
      "a": [
@@ -1187,7 +1230,8 @@
      "ph": "FAH-geh-tai",
      "pn": "3s",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sφάγ|cε|eται"
     },
     {
      "a": [
@@ -1199,7 +1243,8 @@
      "ph": "fah-GO-meh-thah",
      "pn": "1p",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sφαγ|cό|eμεθα"
     },
     {
      "a": [
@@ -1212,7 +1257,8 @@
      "ph": "FAH-geh-stheh",
      "pn": "2p",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sφάγ|cε|eσθε"
     },
     {
      "a": [
@@ -1224,7 +1270,8 @@
      "ph": "FAH-gon-tai",
      "pn": "3p",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sφάγ|cο|eνται"
     },
     {
      "a": [
@@ -1237,7 +1284,8 @@
      "ph": "EH-fah-gon",
      "pn": "1s/3p",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἔ|sφαγ|cο|eν"
     },
     {
      "a": [
@@ -1249,7 +1297,8 @@
      "ph": "EH-fah-gehs",
      "pn": "2s",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἔ|sφαγ|cε|eς"
     },
     {
      "a": [
@@ -1263,7 +1312,8 @@
      "ph": "EH-fah-gehn",
      "pn": "3s",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἔ|sφαγ|cε|eν"
     },
     {
      "a": [
@@ -1275,7 +1325,8 @@
      "ph": "eh-FAH-go-mehn",
      "pn": "1p",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἐ|sφάγ|cο|eμεν"
     },
     {
      "a": [
@@ -1288,7 +1339,8 @@
      "ph": "eh-FAH-geh-teh",
      "pn": "2p",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἐ|sφάγ|cε|eτε"
     }
    ]
   },
@@ -1623,7 +1675,8 @@
      "l": 2,
      "ph": "SOH-zoh",
      "pn": "1s",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sσῴζ|eω"
     },
     {
      "a": [
@@ -1634,7 +1687,8 @@
      "l": 2,
      "ph": "SOH-zays",
      "pn": "2s",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sσῴζ|eεις"
     },
     {
      "a": [
@@ -1647,7 +1701,8 @@
      "l": 2,
      "ph": "SOH-zay",
      "pn": "3s",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sσῴζ|eει"
     },
     {
      "a": [
@@ -1658,7 +1713,8 @@
      "l": 2,
      "ph": "SOH-zo-mehn",
      "pn": "1p",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sσῴζ|cο|eμεν"
     },
     {
      "a": [
@@ -1670,7 +1726,8 @@
      "l": 2,
      "ph": "SOH-zeh-teh",
      "pn": "2p",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sσῴζ|cε|eτε"
     },
     {
      "a": [
@@ -1681,7 +1738,8 @@
      "l": 2,
      "ph": "SOH-zoo-seen",
      "pn": "3p",
-     "t": "pa"
+     "t": "pa",
+     "vp": "sσῴζ|cου|eσιν"
     },
     {
      "a": [
@@ -1695,7 +1753,8 @@
      "l": 9,
      "ph": "SOH-zo-mai",
      "pn": "1s",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sσῴζ|cο|eμαι"
     },
     {
      "a": [
@@ -1709,7 +1768,8 @@
      "l": 9,
      "ph": "SOH-zay",
      "pn": "2s",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sσῴζ|eῃ"
     },
     {
      "a": [
@@ -1731,7 +1791,8 @@
      "l": 9,
      "ph": "SOH-zeh-tai",
      "pn": "3s",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sσῴζ|cε|eται"
     },
     {
      "a": [
@@ -1745,7 +1806,8 @@
      "l": 9,
      "ph": "soh-ZO-meh-thah",
      "pn": "1p",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sσῳζ|cό|eμεθα"
     },
     {
      "a": [
@@ -1763,7 +1825,8 @@
      "l": 9,
      "ph": "SOH-zeh-stheh",
      "pn": "2p",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sσῴζ|cε|eσθε"
     },
     {
      "a": [
@@ -1777,7 +1840,8 @@
      "l": 9,
      "ph": "SOH-zon-tai",
      "pn": "3p",
-     "t": "pmp"
+     "t": "pmp",
+     "vp": "sσῴζ|cο|eνται"
     },
     {
      "a": [
@@ -1793,7 +1857,8 @@
      "l": 10,
      "ph": "EH-soh-zon",
      "pn": "1s/3p",
-     "t": "ia"
+     "t": "ia",
+     "vp": "aἔ|sσῳζ|cο|eν"
     },
     {
      "a": [
@@ -1806,7 +1871,8 @@
      "l": 10,
      "ph": "EH-soh-zehs",
      "pn": "2s",
-     "t": "ia"
+     "t": "ia",
+     "vp": "aἔ|sσῳζ|cε|eς"
     },
     {
      "a": [
@@ -1825,7 +1891,8 @@
      "l": 10,
      "ph": "EH-soh-zehn",
      "pn": "3s",
-     "t": "ia"
+     "t": "ia",
+     "vp": "aἔ|sσῳζ|cε|eν"
     },
     {
      "a": [
@@ -1838,7 +1905,8 @@
      "l": 10,
      "ph": "eh-SOH-zo-mehn",
      "pn": "1p",
-     "t": "ia"
+     "t": "ia",
+     "vp": "aἐ|sσῴζ|cο|eμεν"
     },
     {
      "a": [
@@ -1854,7 +1922,8 @@
      "l": 10,
      "ph": "eh-SOH-zeh-teh",
      "pn": "2p",
-     "t": "ia"
+     "t": "ia",
+     "vp": "aἐ|sσῴζ|cε|eτε"
     },
     {
      "a": [
@@ -1868,7 +1937,8 @@
      "l": 11,
      "ph": "eh-soh-ZO-mayn",
      "pn": "1s",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἐ|sσῳζ|cό|eμην"
     },
     {
      "a": [
@@ -1882,7 +1952,8 @@
      "l": 11,
      "ph": "eh-SOH-zoo",
      "pn": "2s",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἐ|sσῴζ|cου"
     },
     {
      "a": [
@@ -1904,7 +1975,8 @@
      "l": 11,
      "ph": "eh-SOH-zeh-to",
      "pn": "3s",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἐ|sσῴζ|cε|eτο"
     },
     {
      "a": [
@@ -1918,7 +1990,8 @@
      "l": 11,
      "ph": "eh-soh-ZO-meh-thah",
      "pn": "1p",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἐ|sσῳζ|cό|eμεθα"
     },
     {
      "a": [
@@ -1936,7 +2009,8 @@
      "l": 11,
      "ph": "eh-SOH-zeh-stheh",
      "pn": "2p",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἐ|sσῴζ|cε|eσθε"
     },
     {
      "a": [
@@ -1950,7 +2024,8 @@
      "l": 11,
      "ph": "eh-SOH-zon-to",
      "pn": "3p",
-     "t": "imp"
+     "t": "imp",
+     "vp": "aἐ|sσῴζ|cο|eντο"
     },
     {
      "a": [
@@ -1962,7 +2037,8 @@
      "ph": "SOH-soh",
      "pn": "1s",
      "t": "fa",
-     "tl": "future active"
+     "tl": "future active",
+     "vp": "sσώ|mσ|eω"
     },
     {
      "a": [
@@ -1974,7 +2050,8 @@
      "ph": "SOH-says",
      "pn": "2s",
      "t": "fa",
-     "tl": "future active"
+     "tl": "future active",
+     "vp": "sσώ|mσ|eεις"
     },
     {
      "a": [
@@ -1988,7 +2065,8 @@
      "ph": "SOH-say",
      "pn": "3s",
      "t": "fa",
-     "tl": "future active"
+     "tl": "future active",
+     "vp": "sσώ|mσ|eει"
     },
     {
      "a": [
@@ -2000,7 +2078,8 @@
      "ph": "SOH-so-mehn",
      "pn": "1p",
      "t": "fa",
-     "tl": "future active"
+     "tl": "future active",
+     "vp": "sσώ|mσ|cο|eμεν"
     },
     {
      "a": [
@@ -2013,7 +2092,8 @@
      "ph": "SOH-seh-teh",
      "pn": "2p",
      "t": "fa",
-     "tl": "future active"
+     "tl": "future active",
+     "vp": "sσώ|mσ|cε|eτε"
     },
     {
      "a": [
@@ -2025,7 +2105,8 @@
      "ph": "SOH-soo-seen",
      "pn": "3p",
      "t": "fa",
-     "tl": "future active"
+     "tl": "future active",
+     "vp": "sσώ|mσ|cου|eσιν"
     },
     {
      "a": [
@@ -2038,7 +2119,8 @@
      "ph": "SOH-so-mai",
      "pn": "1s",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sσώ|mσ|cο|eμαι"
     },
     {
      "a": [
@@ -2051,7 +2133,8 @@
      "ph": "SOH-say",
      "pn": "2s",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sσώ|mσ|eῃ"
     },
     {
      "a": [
@@ -2068,7 +2151,8 @@
      "ph": "SOH-seh-tai",
      "pn": "3s",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sσώ|mσ|cε|eται"
     },
     {
      "a": [
@@ -2081,7 +2165,8 @@
      "ph": "soh-SO-meh-thah",
      "pn": "1p",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sσω|mσ|cό|eμεθα"
     },
     {
      "a": [
@@ -2096,7 +2181,8 @@
      "ph": "SOH-seh-stheh",
      "pn": "2p",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sσώ|mσ|cε|eσθε"
     },
     {
      "a": [
@@ -2109,7 +2195,8 @@
      "ph": "SOH-son-tai",
      "pn": "3p",
      "t": "fm",
-     "tl": "future middle"
+     "tl": "future middle",
+     "vp": "sσώ|mσ|cο|eνται"
     },
     {
      "a": [
@@ -2121,7 +2208,8 @@
      "ph": "EH-soh-sah",
      "pn": "1s",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἔ|sσω|mσ|cα"
     },
     {
      "a": [
@@ -2133,7 +2221,8 @@
      "ph": "EH-soh-sahs",
      "pn": "2s",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἔ|sσω|mσ|cα|eς"
     },
     {
      "a": [
@@ -2147,7 +2236,8 @@
      "ph": "EH-soh-sehn",
      "pn": "3s",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἔ|sσω|mσ|cε|eν"
     },
     {
      "a": [
@@ -2159,7 +2249,8 @@
      "ph": "eh-SOH-sah-mehn",
      "pn": "1p",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἐ|sσώ|mσ|cα|eμεν"
     },
     {
      "a": [
@@ -2172,7 +2263,8 @@
      "ph": "eh-SOH-sah-teh",
      "pn": "2p",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἐ|sσώ|mσ|cα|eτε"
     },
     {
      "a": [
@@ -2184,7 +2276,8 @@
      "ph": "EH-soh-sahn",
      "pn": "3p",
      "t": "aa",
-     "tl": "aorist active"
+     "tl": "aorist active",
+     "vp": "aἔ|sσω|mσ|cα|eν"
     },
     {
      "a": [
@@ -2197,7 +2290,8 @@
      "ph": "eh-soh-SAH-mayn",
      "pn": "1s",
      "t": "am",
-     "tl": "aorist middle"
+     "tl": "aorist middle",
+     "vp": "aἐ|sσω|mσ|cά|eμην"
     },
     {
      "a": [
@@ -2210,7 +2304,8 @@
      "ph": "eh-SOH-soh",
      "pn": "2s",
      "t": "am",
-     "tl": "aorist middle"
+     "tl": "aorist middle",
+     "vp": "aἐ|sσώ|mσ|eω"
     },
     {
      "a": [
@@ -2227,7 +2322,8 @@
      "ph": "eh-SOH-sah-to",
      "pn": "3s",
      "t": "am",
-     "tl": "aorist middle"
+     "tl": "aorist middle",
+     "vp": "aἐ|sσώ|mσ|cα|eτο"
     },
     {
      "a": [
@@ -2240,7 +2336,8 @@
      "ph": "eh-soh-SAH-meh-thah",
      "pn": "1p",
      "t": "am",
-     "tl": "aorist middle"
+     "tl": "aorist middle",
+     "vp": "aἐ|sσω|mσ|cά|eμεθα"
     },
     {
      "a": [
@@ -2255,7 +2352,8 @@
      "ph": "eh-SOH-sah-stheh",
      "pn": "2p",
      "t": "am",
-     "tl": "aorist middle"
+     "tl": "aorist middle",
+     "vp": "aἐ|sσώ|mσ|cα|eσθε"
     },
     {
      "a": [
@@ -2268,7 +2366,8 @@
      "ph": "eh-SOH-sahn-to",
      "pn": "3p",
      "t": "am",
-     "tl": "aorist middle"
+     "tl": "aorist middle",
+     "vp": "aἐ|sσώ|mσ|cα|eντο"
     },
     {
      "a": [
@@ -2280,7 +2379,8 @@
      "ph": "SEH-soh-kah",
      "pn": "1s",
      "t": "xa",
-     "tl": "perfect active"
+     "tl": "perfect active",
+     "vp": "rσέ|sσω|mκ|eα"
     },
     {
      "a": [
@@ -2292,7 +2392,8 @@
      "ph": "SEH-soh-kahs",
      "pn": "2s",
      "t": "xa",
-     "tl": "perfect active"
+     "tl": "perfect active",
+     "vp": "rσέ|sσω|mκ|cα|eς"
     },
     {
      "a": [
@@ -2306,7 +2407,8 @@
      "ph": "SEH-soh-kehn",
      "pn": "3s",
      "t": "xa",
-     "tl": "perfect active"
+     "tl": "perfect active",
+     "vp": "rσέ|sσω|mκ|cε|eν"
     },
     {
      "a": [
@@ -2318,7 +2420,8 @@
      "ph": "seh-SOH-kah-mehn",
      "pn": "1p",
      "t": "xa",
-     "tl": "perfect active"
+     "tl": "perfect active",
+     "vp": "rσε|sσώ|mκ|cα|eμεν"
     },
     {
      "a": [
@@ -2331,7 +2434,8 @@
      "ph": "seh-SOH-kah-teh",
      "pn": "2p",
      "t": "xa",
-     "tl": "perfect active"
+     "tl": "perfect active",
+     "vp": "rσε|sσώ|mκ|cα|eτε"
     },
     {
      "a": [
@@ -2343,7 +2447,8 @@
      "ph": "seh-SOH-kah-seen",
      "pn": "3p",
      "t": "xa",
-     "tl": "perfect active"
+     "tl": "perfect active",
+     "vp": "rσε|sσώ|mκ|cα|eσιν"
     },
     {
      "a": [
@@ -2355,7 +2460,8 @@
      "ph": "eh-SOH-thayn",
      "pn": "1s",
      "t": "ap",
-     "tl": "aorist passive"
+     "tl": "aorist passive",
+     "vp": "aἐ|sσώ|mθη|eν"
     },
     {
      "a": [
@@ -2367,7 +2473,8 @@
      "ph": "eh-SOH-thays",
      "pn": "2s",
      "t": "ap",
-     "tl": "aorist passive"
+     "tl": "aorist passive",
+     "vp": "aἐ|sσώ|mθη|eς"
     },
     {
      "a": [
@@ -2381,7 +2488,8 @@
      "ph": "eh-SOH-thay",
      "pn": "3s",
      "t": "ap",
-     "tl": "aorist passive"
+     "tl": "aorist passive",
+     "vp": "aἐ|sσώ|mθη"
     },
     {
      "a": [
@@ -2393,7 +2501,8 @@
      "ph": "eh-SOH-thay-mehn",
      "pn": "1p",
      "t": "ap",
-     "tl": "aorist passive"
+     "tl": "aorist passive",
+     "vp": "aἐ|sσώ|mθη|eμεν"
     },
     {
      "a": [
@@ -2406,7 +2515,8 @@
      "ph": "eh-SOH-thay-teh",
      "pn": "2p",
      "t": "ap",
-     "tl": "aorist passive"
+     "tl": "aorist passive",
+     "vp": "aἐ|sσώ|mθη|eτε"
     },
     {
      "a": [
@@ -2418,7 +2528,8 @@
      "ph": "eh-SOH-thay-sahn",
      "pn": "3p",
      "t": "ap",
-     "tl": "aorist passive"
+     "tl": "aorist passive",
+     "vp": "aἐ|sσώ|mθη|eσαν"
     },
     {
      "a": [
@@ -2430,7 +2541,8 @@
      "ph": "soh-THAY-so-mai",
      "pn": "1s",
      "t": "fp",
-     "tl": "future passive"
+     "tl": "future passive",
+     "vp": "sσω|mθήσ|cο|eμαι"
     },
     {
      "a": [
@@ -2442,7 +2554,8 @@
      "ph": "soh-THAY-say",
      "pn": "2s",
      "t": "fp",
-     "tl": "future passive"
+     "tl": "future passive",
+     "vp": "sσω|mθήσ|eῃ"
     },
     {
      "a": [
@@ -2456,7 +2569,8 @@
      "ph": "soh-THAY-seh-tai",
      "pn": "3s",
      "t": "fp",
-     "tl": "future passive"
+     "tl": "future passive",
+     "vp": "sσω|mθήσ|cε|eται"
     },
     {
      "a": [
@@ -2468,7 +2582,8 @@
      "ph": "soh-thay-SO-meh-thah",
      "pn": "1p",
      "t": "fp",
-     "tl": "future passive"
+     "tl": "future passive",
+     "vp": "sσω|mθησ|cό|eμεθα"
     },
     {
      "a": [
@@ -2481,7 +2596,8 @@
      "ph": "soh-THAY-seh-stheh",
      "pn": "2p",
      "t": "fp",
-     "tl": "future passive"
+     "tl": "future passive",
+     "vp": "sσω|mθήσ|cε|eσθε"
     },
     {
      "a": [
@@ -2493,7 +2609,8 @@
      "ph": "soh-THAY-son-tai",
      "pn": "3p",
      "t": "fp",
-     "tl": "future passive"
+     "tl": "future passive",
+     "vp": "sσω|mθήσ|cο|eνται"
     }
    ]
   },
